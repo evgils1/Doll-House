@@ -109,8 +109,8 @@ ModelImporter:
   assetBundleVariant: 
 AssetOrigin:
   serializedVersion: 1
-  productId: 13005
-  packageName: Yughues Free Manmade Materials
+  productId: 12962
+  packageName: Yughues Free Rock Materials
   packageVersion: 1.0
-  assetPath: Assets/YughuesFreeManmadeMaterials/Preview/Mesh_Sphere.fbx
-  uploadId: 747923
+  assetPath: Assets/Materials/YughuesFreeManmadeMaterials/Preview/Mesh_Sphere.fbx
+  uploadId: 751837
