@@ -1140,6 +1140,105 @@ Transform:
   m_Children: []
   m_Father: {fileID: 160052278}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &76942066
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1475867795, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OSMNodeID: 0
+  activeSplineNode: 1
+  leftIndent: 3.6621094
+  leftIndentAlignment: 0
+  rightIndent: 4.7307086
+  rightIndentAlignment: 0
+  leftSurrounding: 2
+  rightSurrounding: 2
+  leftSurroundingAdjusted: 0
+  rightSurroundingAdjusted: 0
+  radius: 0
+  bridgeObject: 0
+  bridgeStartLevelDistance: 0
+  bridgeEndLevelDistance: 0
+  rotation: 0
+  position: {x: 574.13965, y: 18.523968, z: 669.3443}
+  oldPosition: {x: 574.13965, y: 18.523968, z: 669.3443}
+  positionTmp: {x: 0, y: 0, z: 0}
+  controlType: 0
+  controlTypeTmp: 0
+  rotations: 0
+  circularRadius: 1
+  circularAngle: 90
+  circularSegments: 10
+  splineStrength: 0.5
+  direction: {x: -0.69787186, y: 0.004772628, z: 0.7162068}
+  direction1: {x: -0.6978798, y: 0, z: 0.7162149}
+  rl: {x: 569.8424, y: 18.523968, z: 665.15704}
+  rr: {x: 578.4369, y: 18.523968, z: 673.53156}
+  followTerrainContours: 0
+  startSplinePoint: 18
+  startDistance: 37.35053
+  startUVY: 0
+  totalDistance: 0
+  totalDistanceString: 0
+  slopeAngle: 0
+  angleString: 0
+  gradeString: 0
+  rotationCenter: 0.5
+  soData: []
+  controllerType: 0
+  randomYPosition: 0
+  randomMinYPosition: 0
+  randomMaxYPosition: 0
+  minRandomYPositionDistance: 0
+  maxRandomYPositionDistance: 0
+  randomMinRotation: 0
+  randomMaxRotation: 0
+  minRandomRotationDistance: 0
+  maxRandomRotationDistance: 0
+  prevLeftIndent: 0
+  prevRightIndent: 0
+  prevLeftSurrounding: 0
+  prevRightSurrounding: 0
+  prevControlType: 0
+  snappedMarker: 0
+  attachExit: 0
+  exitType: 0
+  exitGeometryType: 0
+  startExitInt: 0
+  endExitInt: 0
+  startExitOffset: 0
+  extrusionDistance: 10
+  extrusionType: 0
+  fixedDistance: 10
+  connectionAngle: 10
+  connectionRadius: 5
+  exitMaterial: {fileID: 0}
+  connectionMaterial: {fileID: 0}
+  exitRoadType: 0
+  connectionRoadType: 0
+  exitInnerVertices: []
+  customColor: {r: 0, g: 0, b: 0, a: 0}
+  roadMarkerWidth: 0
+  roadShape:
+  - {x: 5, y: 0}
+  - {x: -5, y: 0}
+  roadShapeVecsGlobal:
+  - {x: 570.5586, y: 18.523968, z: 665.8549}
+  - {x: 577.7207, y: 18.523968, z: 672.8337}
+  roadShapeDistanceMin: 0
+  roadShapeDistanceMax: 1
+  perpDir: {x: -0.7162068, y: 0, z: -0.69787186}
+  perpDirRotated: {x: -0.7162149, y: 0, z: -0.69787985}
+  markerStartUVY: 0.47010565
+  customPoints: []
+  handleObject: {fileID: 0}
 --- !u!1 &85741079
 GameObject:
   m_ObjectHideFlags: 0
@@ -2118,6 +2217,23 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!114 &137682296
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 561528938, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  roadScr: {fileID: 975630153}
+  prefabScr: {fileID: 0}
+  markers: 00000000
+  startEnd: 0
+  prefab: {fileID: 0}
 --- !u!1 &146611570
 GameObject:
   m_ObjectHideFlags: 0
@@ -2129,6 +2245,7 @@ GameObject:
   - component: {fileID: 146611573}
   - component: {fileID: 146611572}
   - component: {fileID: 146611571}
+  - component: {fileID: 146611574}
   m_Layer: 0
   m_Name: Terrain
   m_TagString: Untagged
@@ -2211,6 +2328,51 @@ Transform:
   m_Children: []
   m_Father: {fileID: 0}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &146611574
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 146611570}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 910771039, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  surfacevecs: []
+  tdataFloat: []
+  terrainData: {fileID: 15600000, guid: a98fce660bac42d4aa9d67021ddb07d4, type: 2}
+  xStart: 0
+  zStart: 0
+  roadSurface: {fileID: 0}
+  surfaceMesh: {fileID: 0}
+  surfaceCollider: {fileID: 0}
+  terrainDataStored: []
+  terrainChanges: []
+  terrainTrees: []
+  detailInstances: []
+  detailInstanceStarts: 
+  surfaceObjects: []
+  terrainTestPoints: []
+  splatData: []
+  addedTrees: []
+  holes: []
+  terrainHeightsBackup: []
+  terrainTreesBackup: []
+  terrainDetailBackup: []
+  terrainSplatBackup: []
+  detailInstanceStartsBackUp: 
+  heightmapFlag: 0
+  splatmapFlag: 0
+  treeFlag: 0
+  detailFlag: 0
+  holesFlag: 0
+  terrainDone: 0
+  backupFlagNotification: 0
+  ignore: 0
+  backupObject: {fileID: 0}
+  terrain: {fileID: 0}
 --- !u!1001 &147562249
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -2572,6 +2734,11 @@ GameObject:
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
   m_IsActive: 1
+--- !u!4 &193571216 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1876665681830261705, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
+  m_PrefabInstance: {fileID: 1661762201}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &211670048
 GameObject:
   m_ObjectHideFlags: 0
@@ -4922,8 +5089,8 @@ GameObject:
   - component: {fileID: 359772952}
   - component: {fileID: 359772956}
   m_Layer: 0
-  m_Name: Door Block
-  m_TagString: Untagged
+  m_Name: Door Block (Front)
+  m_TagString: Z Teleporter
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
   m_StaticEditorFlags: 0
@@ -4944,7 +5111,7 @@ BoxCollider:
     m_Bits: 0
   m_LayerOverridePriority: 0
   m_IsTrigger: 0
-  m_ProvidesContacts: 0
+  m_ProvidesContacts: 1
   m_Enabled: 1
   serializedVersion: 3
   m_Size: {x: 1, y: 1, z: 1}
@@ -5015,7 +5182,7 @@ Transform:
   m_LocalScale: {x: 2, y: 2, z: 2}
   m_ConstrainProportionsScale: 0
   m_Children: []
-  m_Father: {fileID: 369849126}
+  m_Father: {fileID: 193571216}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!114 &359772956
 MonoBehaviour:
@@ -5029,7 +5196,12 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 12e3f9d6f7ce39e4ca2f71b6283a0b49, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  playerPosition: {x: 0, y: 0, z: 0}
+  zPositionGuide: 729
+  xPositionGuide: 0
+  zPositionOut: 726
+  xPositionOut: 0
+  zPositionIn: 732
+  xPositionIn: 0
 --- !u!1 &361106895
 GameObject:
   m_ObjectHideFlags: 0
@@ -7695,11 +7867,6 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 0}
---- !u!4 &369849126 stripped
-Transform:
-  m_CorrespondingSourceObject: {fileID: 1875161217831392945, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
-  m_PrefabInstance: {fileID: 1661762201}
-  m_PrefabAsset: {fileID: 0}
 --- !u!1 &382192232
 GameObject:
   m_ObjectHideFlags: 0
@@ -11108,6 +11275,128 @@ MonoBehaviour:
   m_SelectedFaces: 
   m_SelectedEdges: []
   m_SelectedVertices: 
+--- !u!1 &509850443
+GameObject:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 509850448}
+  - component: {fileID: 509850447}
+  - component: {fileID: 509850446}
+  - component: {fileID: 509850445}
+  - component: {fileID: 509850444}
+  m_Layer: 31
+  m_Name: surface
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &509850444
+MonoBehaviour:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509850443}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -257043915, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!64 &509850445
+MeshCollider:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509850443}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 0
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1104216544}
+--- !u!23 &509850446
+MeshRenderer:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509850443}
+  m_Enabled: 0
+  m_CastShadows: 0
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 6df83606ee896204ea5f2925b610f5fb, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &509850447
+MeshFilter:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509850443}
+  m_Mesh: {fileID: 1104216544}
+--- !u!4 &509850448
+Transform:
+  m_ObjectHideFlags: 1
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 509850443}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 975630154}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &527829769 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 6522152785622392846, guid: 612c93b5086874d418ec7b3e383620d2, type: 3}
@@ -12603,6 +12892,11 @@ MonoBehaviour:
   m_ObsoleteUseShadowQualitySettings: 0
   m_ObsoleteCustomShadowResolution: 512
   m_ObsoleteContactShadows: 0
+--- !u!4 &799098592 stripped
+Transform:
+  m_CorrespondingSourceObject: {fileID: 1876327776277218951, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
+  m_PrefabInstance: {fileID: 1661762201}
+  m_PrefabAsset: {fileID: 0}
 --- !u!1 &813360589 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1873735623472685341, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
@@ -13613,6 +13907,52 @@ MonoBehaviour:
   m_ObsoleteUseShadowQualitySettings: 0
   m_ObsoleteCustomShadowResolution: 512
   m_ObsoleteContactShadows: 0
+--- !u!28 &891506744
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 2
+  m_Height: 2
+  m_CompleteImageSize: 20
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 2
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 20
+  _typelessdata: 383838ff383838ff383838ff383838ff383838ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!1001 &928862721
 PrefabInstance:
   m_ObjectHideFlags: 0
@@ -13982,6 +14322,52 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!28 &955425985
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 2
+  m_Height: 2
+  m_CompleteImageSize: 20
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 2
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 20
+  _typelessdata: 414141ff414141ff414141ff414141ff414141ff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!1 &959802823 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1873591341083433987, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
@@ -14162,6 +14548,1195 @@ Transform:
   - {fileID: 1332695354}
   m_Father: {fileID: 1049552903}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!1 &975630152
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 975630154}
+  - component: {fileID: 975630153}
+  - component: {fileID: 975630157}
+  - component: {fileID: 975630156}
+  - component: {fileID: 975630155}
+  m_Layer: 0
+  m_Name: road_0001
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 2147483647
+  m_IsActive: 1
+--- !u!114 &975630153
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975630152}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -216737829, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  baseScript: {fileID: 1127311380}
+  roadName: road_0001
+  id: 1761936676
+  locked: 0
+  roadType: 0
+  rt:
+    roadTypeName: 
+    id: 0
+    timestamp: 0
+    roadWidth: 0
+    advancedWidthSettings: 0
+    faceDistance: 0
+    angleTreshold: 0
+    uvTiling: 0
+    uv4Type: 0
+    type: 0
+    detailDistance: 0
+    planarUVs: 0
+    outerIndent: 0
+    roadShapeDataActive: 0
+    roadShapeData:
+      nodes: []
+      hardEdge: 
+      priorityNodeIndexLeft: 0
+      priorityNodeIndexRight: 0
+      nodesV3: []
+      lanes: []
+      leftLanes: 0
+      rightLanes: 0
+      symmetrical: 0
+      leftSidewalkOffset: 0
+      rightSidewalkOffset: 0
+      outerLaneMarkingLeftIndex: 0
+      includeOuterlaneLeftInShape: 0
+      includeOuterlaneRightInShape: 0
+      outerLaneMarkingRightIndex: 0
+      outerOuterLaneMarkingLeftIndex: 0
+      outerOuterLaneMarkingRightIndex: 0
+      selectedNode: 0
+      selectedLaneNode: 0
+      isSymmetrical: 0
+      isset: 0
+    excludeFromTrafficAI: 0
+    minSpeed: 0
+    maxSpeed: 0
+    speedLimit: 0
+    speedLimitConnections: 0
+    roadShape: []
+    roadShapeExt: []
+    roadShapeExt2: []
+    doConnectionTri: 
+    doConnectionTriExt: 
+    roadShapeUVs: []
+    roadShapeExtUVs: []
+    roadShapeExtUVs2: []
+    roadShapeUVs2: []
+    preserveUVs: 0
+    hardEdge: 
+    roadShapeVecsString: 
+    defaultSidewalk: 0
+    sidewalks: 0
+    sidewalkHeight: 0
+    sidewalkWidth: 0
+    crosswalks: 0
+    crosswalkIntervals: 0
+    crosswalksIntersections: 0
+    crosswalkPrefab: {fileID: 0}
+    crosswalkHeightOffset: 0
+    crosswalkType: 0
+    crosswalkDecal: {fileID: 0}
+    roadMaterial: {fileID: 0}
+    roadMaterials: []
+    roadPhysicsMaterial: {fileID: 0}
+    roadPhysicsMaterials: []
+    connectionMaterial: {fileID: 0}
+    isSideObject: 0
+    isCustomRoad: 0
+    subSegments: 0
+    soData: []
+    soDataExt: []
+    soDataLog: []
+    layer: 0
+    isStatic: 0
+    tag: 
+    renderingLayerMask: 0
+    splatMapActive: 0
+    splatIndex: 0
+    expandLevel: 0
+    smoothLevel: 0
+    splatOpacity: 0
+    followTerrainContours: 0
+    terrainContoursOffset: 0
+    terrainDeformation: 0
+    defaultIndent: 0
+    defaultSurrounding: 0
+    maxRoadheight: 0
+    maxTerrainHeightOffset: 0
+    minTerrainHeightDistance: 0
+    maxTerrainHeightDistance: 0
+    castShadow: 0
+    randomnessFlag: 0
+    randomYPosition: 0
+    randomMinYPosition: 0
+    randomMaxYPosition: 0
+    minRandomYPositionDistance: 0
+    maxRandomYPositionDistance: 0
+    randomMinRotation: 0
+    randomMaxRotation: 0
+    minRandomRotationDistance: 0
+    maxRandomRotationDistance: 0
+    vegetationStudioMaskLineActive: 0
+    vegetationStudioGrassPerimeter: 0
+    vegetationStudioPlantPerimeter: 0
+    vegetationStudioTreePerimeter: 0
+    vegetationStudioObjectPerimeter: 0
+    vegetationStudioLargeObjectPerimeter: 0
+    vegetationStudioBiomeMaskActive: 0
+    vegetationStudioBiomeMaskDistance: 0
+    vegetationStudioBiomeMaskBlendDistance: 0
+    vegetationStudioBiomeMaskNoiseScale: 0
+    decalPresets: []
+    decalClassPresets: []
+    defaultRamp: 0
+    extrusionType: 0
+    extrusionDistance: 0
+    fixedDistance: 0
+    connectionAngle: 0
+    connectionRadius: 0
+    oneWay: 0
+    cornerRadiusMainRoad: 0
+    cornerSementsMainRoad: 0
+    cornerRadiusSecondaryRoad: 0
+    cornerRadiusSecondaryCurvature: 0
+    cornerSementsSecondaryRoad: 0
+    mainRoadsOnly: 0
+    isRoadShape: 0
+    controlType: 0
+    vertexColor: {r: 0, g: 0, b: 0, a: 0}
+    trafficPosts: []
+    activeTrafficPostIndex: 0
+    showTrafficPosts: 0
+    materialCreator: 0
+    synchRoadWidth: 0
+    totalLanes: 0
+    laneWidth: 0
+    shoulderWidthLeft: 0
+    shoulderWidthRight: 0
+    leftLineMarkingWidth: 0
+    rightLineMarkingWidth: 0
+    leftLineMarkingColor: {r: 0, g: 0, b: 0, a: 0}
+    rightLineMarkingColor: {r: 0, g: 0, b: 0, a: 0}
+    leftLineMarkingStyle: 0
+    rightLineMarkingStyle: 0
+    leftLineMarkingSize: 0
+    rightLineMarkingSize: 0
+    leftLineMarkingInterval: 0
+    rightLineMarkingInterval: 0
+    laneMarkingStyle: 0
+    LaneMarkingColor: {r: 0, g: 0, b: 0, a: 0}
+    laneMarkingWidth: 0
+    laneMarkingSize: 0
+    laneMarkingInterval: 0
+    medianIsland: 0
+    medianWidth: 0
+    medianLineMarkingStyle: 0
+    medianLineMarkingWidth: 0
+    medianLineMarkingSize: 0
+    medianLineMarkingInterval: 0
+    medianLineMarkingSpace: 0
+    medianLeftLineMarkingColor: {r: 0, g: 0, b: 0, a: 0}
+    medianRightLineMarkingColor: {r: 0, g: 0, b: 0, a: 0}
+    materialType: 0
+    baseTexture: {fileID: 0}
+    baseTextureSize: 0
+    baseTexture2: {fileID: 0}
+    normalMap: {fileID: 0}
+    pbrTexture: {fileID: 0}
+    pbrLaneStrength: 0
+    pbrCurveStrength: 0
+    noiseTexture: {fileID: 0}
+    noiseTexture2: {fileID: 0}
+    linesTexture: {fileID: 0}
+    linesTextureSize: 0
+    linesNormalMapBlend: 0
+    normalMapScale: 0
+    metallicScale: 0
+    smoothnessScale: 0
+    aoScale: 0
+    lineMaskQuality: 0
+  defaultControlType: 0
+  isCustomRoadSet: 0
+  isCustomRoad: 0
+  isBridge: 0
+  bridgeAtStart: 0
+  bridgeAtEnd: 0
+  markers: []
+  tmpMarkers: []
+  markersExt:
+  - {fileID: 1846441144}
+  - {fileID: 76942066}
+  tmpMarkersExt:
+  - {fileID: 1846441144}
+  - {fileID: 76942066}
+  tValues:
+  - 0
+  - 0.09102948
+  - 0.16064022
+  - 0.21954162
+  - 0.27308837
+  - 0.32128042
+  - 0.36947247
+  - 0.41766453
+  - 0.46585658
+  - 0.5140487
+  - 0.562241
+  - 0.61043334
+  - 0.65862566
+  - 0.706818
+  - 0.760365
+  - 0.81391203
+  - 0.87816846
+  - 1
+  roadWidth: 10
+  lanes: 0
+  leftShoulderWidth: 3
+  rightShoulderWidth: 3
+  laneWidth: 3
+  faceDistance: 2
+  angleTreshold: 45
+  resolutionFlag: 0
+  angleThresholdFlag: 0
+  closedTrack: 0
+  minNodeDistance: 5
+  nodeWithinRange: 1
+  uvTiling: 1
+  lockUVTiling: 0
+  planarUVs: 0
+  flipNormals: 0
+  vertexColor: {r: 0, g: 0, b: 0, a: 0}
+  defaultLeftSidewalk: 0
+  defaultRightSidewalk: 0
+  defaultLeftSidewalkid: 0
+  defaultRightSidewalkid: 0
+  leftSidewalkActive: 0
+  rightSidewalkActive: 0
+  leftSidewalks: []
+  rightSidewalks: []
+  crosswalkObjects: []
+  crosswalkDistances: []
+  exitRoads: []
+  selectedExit: 0
+  randomnessFlag: 0
+  randomnessMarkerFlag: 0
+  randomYPosition: 0
+  randomMinYPosition: 0
+  randomMaxYPosition: 0
+  minRandomYPositionDistance: 0
+  maxRandomYPositionDistance: 0
+  randomMinRotation: 0
+  randomMaxRotation: 0
+  minRandomRotationDistance: 0
+  maxRandomRotationDistance: 0
+  vegetationStudioMaskLineActive: 1
+  vegetationStudioGrassPerimeter: 2
+  vegetationStudioPlantPerimeter: 3
+  vegetationStudioTreePerimeter: 4
+  vegetationStudioObjectPerimeter: 3
+  vegetationStudioLargeObjectPerimeter: 4
+  vegetationStudioBiomeMaskActive: 0
+  vegetationStudioBiomeMaskDistance: 0
+  vegetationStudioBiomeMaskBlendDistance: 0
+  vegetationStudioBiomeMaskNoiseScale: 0
+  vertsStats: 36
+  trisStats: 34
+  indent: 3.6621094
+  surrounding: 2
+  followTerrainContours: 0
+  terrainContoursOffset: 5
+  roadShape:
+  - {x: 5, y: 0}
+  - {x: -5, y: 0}
+  roadShapeIntsStart: 
+  roadShapeIntsEnd: 
+  roadShapeIntsStartFull: 
+  roadShapeIntsEndFull: 
+  roadShapeString: 
+  roadShapeReversedString: 
+  roadShapeMatchCount: 2
+  geoReversed: -1
+  roadShapeCols: 2
+  flipRoadUVs: 0
+  subSegments: 1
+  nodeDistance:
+  - 0
+  - 1
+  roadShapeUVs:
+  - 0
+  - 1
+  roadShapeUVs2:
+  - 0
+  - 1
+  doConnectionTri: 0101
+  randomRotations:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  randomLeftTerrainHeightOffset:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  randomRightTerrainHeightOffset:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  hardEdge: 0000
+  roadShapeMaterialInts: 0000000000000000
+  subMeshCount: 1
+  roadShapeMaterialIntCounts: 02000000
+  controlPoints: []
+  splinePoints:
+  - {x: 600.2057, y: 18.345713, z: 642.59375}
+  - {x: 598.71497, y: 18.355907, z: 644.1236}
+  - {x: 597.2112, y: 18.366192, z: 645.6669}
+  - {x: 595.73566, y: 18.376284, z: 647.18115}
+  - {x: 594.2615, y: 18.386364, z: 648.69403}
+  - {x: 592.84705, y: 18.396036, z: 650.1456}
+  - {x: 591.36755, y: 18.406155, z: 651.6639}
+  - {x: 589.8408, y: 18.416594, z: 653.23083}
+  - {x: 588.2842, y: 18.427242, z: 654.8284}
+  - {x: 586.715, y: 18.437973, z: 656.4387}
+  - {x: 585.15094, y: 18.448668, z: 658.0438}
+  - {x: 583.60956, y: 18.45921, z: 659.6257}
+  - {x: 582.10834, y: 18.469475, z: 661.16644}
+  - {x: 580.6646, y: 18.479347, z: 662.648}
+  - {x: 579.14935, y: 18.489708, z: 664.203}
+  - {x: 577.7509, y: 18.499271, z: 665.6382}
+  - {x: 576.2607, y: 18.509462, z: 667.16754}
+  - {x: 574.13965, y: 18.523968, z: 669.3443}
+  distances:
+  - 0
+  - 2.136068
+  - 4.2908688
+  - 6.4051833
+  - 8.517555
+  - 10.544336
+  - 12.664261
+  - 14.852039
+  - 17.082634
+  - 19.331055
+  - 21.572224
+  - 23.780891
+  - 25.932112
+  - 28.000803
+  - 30.172005
+  - 32.175865
+  - 34.31124
+  - 37.35053
+  markerInts: 000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000001000000
+  insertSplinePoints:
+  - {x: 600.2057, y: 18.345713, z: 642.59375}
+  - {x: 598.71497, y: 18.355907, z: 644.1236}
+  - {x: 597.2112, y: 18.366192, z: 645.6669}
+  - {x: 595.73566, y: 18.376284, z: 647.18115}
+  - {x: 594.2615, y: 18.386364, z: 648.69403}
+  - {x: 592.84705, y: 18.396036, z: 650.1456}
+  - {x: 591.36755, y: 18.406155, z: 651.6639}
+  - {x: 589.8408, y: 18.416594, z: 653.23083}
+  - {x: 588.2842, y: 18.427242, z: 654.8284}
+  - {x: 586.715, y: 18.437973, z: 656.4387}
+  - {x: 585.15094, y: 18.448668, z: 658.0438}
+  - {x: 583.60956, y: 18.45921, z: 659.6257}
+  - {x: 582.10834, y: 18.469475, z: 661.16644}
+  - {x: 580.6646, y: 18.479347, z: 662.648}
+  - {x: 579.14935, y: 18.489708, z: 664.203}
+  - {x: 577.7509, y: 18.499271, z: 665.6382}
+  - {x: 576.2607, y: 18.509462, z: 667.16754}
+  - {x: 574.13965, y: 18.523968, z: 669.3443}
+  soSplinePoints:
+  - {x: 600.2057, y: 18.345713, z: 642.59375}
+  - {x: 598.71497, y: 18.355907, z: 644.1236}
+  - {x: 597.2112, y: 18.366192, z: 645.6669}
+  - {x: 595.73566, y: 18.376284, z: 647.18115}
+  - {x: 594.2615, y: 18.386364, z: 648.69403}
+  - {x: 592.84705, y: 18.396036, z: 650.1456}
+  - {x: 591.36755, y: 18.406155, z: 651.6639}
+  - {x: 589.8408, y: 18.416594, z: 653.23083}
+  - {x: 588.2842, y: 18.427242, z: 654.8284}
+  - {x: 586.715, y: 18.437973, z: 656.4387}
+  - {x: 585.15094, y: 18.448668, z: 658.0438}
+  - {x: 583.60956, y: 18.45921, z: 659.6257}
+  - {x: 582.10834, y: 18.469475, z: 661.16644}
+  - {x: 580.6646, y: 18.479347, z: 662.648}
+  - {x: 579.14935, y: 18.489708, z: 664.203}
+  - {x: 577.7509, y: 18.499271, z: 665.6382}
+  - {x: 576.2607, y: 18.509462, z: 667.16754}
+  - {x: 574.13965, y: 18.523968, z: 669.3443}
+  soSplinePointsLeft:
+  - {x: 596.6247, y: 18.345713, z: 639.1044}
+  - {x: 595.134, y: 18.355907, z: 640.6342}
+  - {x: 593.6302, y: 18.366192, z: 642.1775}
+  - {x: 592.15466, y: 18.376284, z: 643.6918}
+  - {x: 590.6805, y: 18.386364, z: 645.20465}
+  - {x: 589.26605, y: 18.396036, z: 646.6562}
+  - {x: 587.7865, y: 18.406155, z: 648.1745}
+  - {x: 586.2597, y: 18.416594, z: 649.7416}
+  - {x: 584.7032, y: 18.427242, z: 651.33905}
+  - {x: 583.1341, y: 18.437973, z: 652.9493}
+  - {x: 581.56995, y: 18.448668, z: 654.5544}
+  - {x: 580.0285, y: 18.45921, z: 656.13635}
+  - {x: 578.5273, y: 18.469475, z: 657.6771}
+  - {x: 577.0837, y: 18.479347, z: 659.15857}
+  - {x: 575.56836, y: 18.489708, z: 660.7136}
+  - {x: 574.1699, y: 18.499271, z: 662.1488}
+  - {x: 572.6797, y: 18.509462, z: 663.67816}
+  - {x: 570.5586, y: 18.523968, z: 665.8549}
+  soSplinePointsRight:
+  - {x: 603.7867, y: 18.345713, z: 646.0831}
+  - {x: 602.29596, y: 18.355907, z: 647.613}
+  - {x: 600.7922, y: 18.366192, z: 649.15625}
+  - {x: 599.31665, y: 18.376284, z: 650.67053}
+  - {x: 597.84247, y: 18.386364, z: 652.1834}
+  - {x: 596.42804, y: 18.396036, z: 653.6351}
+  - {x: 594.9486, y: 18.406155, z: 655.15326}
+  - {x: 593.42194, y: 18.416594, z: 656.7201}
+  - {x: 591.8652, y: 18.427242, z: 658.3178}
+  - {x: 590.29596, y: 18.437973, z: 659.92816}
+  - {x: 588.73193, y: 18.448668, z: 661.53326}
+  - {x: 587.1906, y: 18.45921, z: 663.115}
+  - {x: 585.6894, y: 18.469475, z: 664.65576}
+  - {x: 584.24554, y: 18.479347, z: 666.13745}
+  - {x: 582.73035, y: 18.489708, z: 667.6924}
+  - {x: 581.3319, y: 18.499271, z: 669.12756}
+  - {x: 579.8417, y: 18.509462, z: 670.6569}
+  - {x: 577.7207, y: 18.523968, z: 672.8337}
+  soSplinePointsLeftClamped:
+  - {x: 596.6247, y: 18.345713, z: 639.1044}
+  - {x: 595.134, y: 18.355907, z: 640.6342}
+  - {x: 593.6302, y: 18.366192, z: 642.1775}
+  - {x: 592.15466, y: 18.376284, z: 643.6918}
+  - {x: 590.6805, y: 18.386364, z: 645.20465}
+  - {x: 589.26605, y: 18.396036, z: 646.6562}
+  - {x: 587.7865, y: 18.406155, z: 648.1745}
+  - {x: 586.2597, y: 18.416594, z: 649.7416}
+  - {x: 584.7032, y: 18.427242, z: 651.33905}
+  - {x: 583.1341, y: 18.437973, z: 652.9493}
+  - {x: 581.56995, y: 18.448668, z: 654.5544}
+  - {x: 580.0285, y: 18.45921, z: 656.13635}
+  - {x: 578.5273, y: 18.469475, z: 657.6771}
+  - {x: 577.0837, y: 18.479347, z: 659.15857}
+  - {x: 575.56836, y: 18.489708, z: 660.7136}
+  - {x: 574.1699, y: 18.499271, z: 662.1488}
+  - {x: 572.6797, y: 18.509462, z: 663.67816}
+  - {x: 570.5586, y: 18.523968, z: 665.8549}
+  soSplinePointsRightClamped:
+  - {x: 603.7867, y: 18.345713, z: 646.0831}
+  - {x: 602.29596, y: 18.355907, z: 647.613}
+  - {x: 600.7922, y: 18.366192, z: 649.15625}
+  - {x: 599.31665, y: 18.376284, z: 650.67053}
+  - {x: 597.84247, y: 18.386364, z: 652.1834}
+  - {x: 596.42804, y: 18.396036, z: 653.6351}
+  - {x: 594.9486, y: 18.406155, z: 655.15326}
+  - {x: 593.42194, y: 18.416594, z: 656.7201}
+  - {x: 591.8652, y: 18.427242, z: 658.3178}
+  - {x: 590.29596, y: 18.437973, z: 659.92816}
+  - {x: 588.73193, y: 18.448668, z: 661.53326}
+  - {x: 587.1906, y: 18.45921, z: 663.115}
+  - {x: 585.6894, y: 18.469475, z: 664.65576}
+  - {x: 584.24554, y: 18.479347, z: 666.13745}
+  - {x: 582.73035, y: 18.489708, z: 667.6924}
+  - {x: 581.3319, y: 18.499271, z: 669.12756}
+  - {x: 579.8417, y: 18.509462, z: 670.6569}
+  - {x: 577.7207, y: 18.523968, z: 672.8337}
+  soSplinePointsLeftFixed: []
+  soSplinePointsRightFixed: []
+  startXPositionIndex: 0
+  endXPositionIndex: 0
+  OQQQQCQQOO:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  OQQOCCQDQO:
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  - 0.5
+  bendAngles:
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  - 0
+  meshVecs:
+  - {x: 596.6247, y: 18.345713, z: 639.1044}
+  - {x: 603.7867, y: 18.345713, z: 646.0831}
+  - {x: 595.134, y: 18.355907, z: 640.6342}
+  - {x: 602.29596, y: 18.355907, z: 647.613}
+  - {x: 593.6302, y: 18.366192, z: 642.1775}
+  - {x: 600.7922, y: 18.366192, z: 649.15625}
+  - {x: 592.15466, y: 18.376284, z: 643.6918}
+  - {x: 599.31665, y: 18.376284, z: 650.67053}
+  - {x: 590.6805, y: 18.386364, z: 645.20465}
+  - {x: 597.84247, y: 18.386364, z: 652.1834}
+  - {x: 589.26605, y: 18.396036, z: 646.6562}
+  - {x: 596.42804, y: 18.396036, z: 653.6351}
+  - {x: 587.7865, y: 18.406155, z: 648.1745}
+  - {x: 594.9486, y: 18.406155, z: 655.15326}
+  - {x: 586.2597, y: 18.416594, z: 649.7416}
+  - {x: 593.42194, y: 18.416594, z: 656.7201}
+  - {x: 584.7032, y: 18.427242, z: 651.33905}
+  - {x: 591.8652, y: 18.427242, z: 658.3178}
+  - {x: 583.1341, y: 18.437973, z: 652.9493}
+  - {x: 590.29596, y: 18.437973, z: 659.92816}
+  - {x: 581.56995, y: 18.448668, z: 654.5544}
+  - {x: 588.73193, y: 18.448668, z: 661.53326}
+  - {x: 580.0285, y: 18.45921, z: 656.13635}
+  - {x: 587.1906, y: 18.45921, z: 663.115}
+  - {x: 578.5273, y: 18.469475, z: 657.6771}
+  - {x: 585.6894, y: 18.469475, z: 664.65576}
+  - {x: 577.0837, y: 18.479347, z: 659.15857}
+  - {x: 584.24554, y: 18.479347, z: 666.13745}
+  - {x: 575.56836, y: 18.489708, z: 660.7136}
+  - {x: 582.73035, y: 18.489708, z: 667.6924}
+  - {x: 574.1699, y: 18.499271, z: 662.1488}
+  - {x: 581.3319, y: 18.499271, z: 669.12756}
+  - {x: 572.6797, y: 18.509462, z: 663.67816}
+  - {x: 579.8417, y: 18.509462, z: 670.6569}
+  - {x: 570.5586, y: 18.523968, z: 665.8549}
+  - {x: 577.7207, y: 18.523968, z: 672.8337}
+  meshUVs:
+  - {x: 0, y: 0}
+  - {x: 1, y: 0}
+  - {x: 0, y: 0.40032837}
+  - {x: 1, y: 0.40032837}
+  - {x: 0, y: 0.8041675}
+  - {x: 1, y: 0.8041675}
+  - {x: 0, y: 1.200419}
+  - {x: 1, y: 1.200419}
+  - {x: 0, y: 1.5963063}
+  - {x: 1, y: 1.5963063}
+  - {x: 0, y: 1.9761528}
+  - {x: 1, y: 1.9761528}
+  - {x: 0, y: 2.3734558}
+  - {x: 1, y: 2.3734558}
+  - {x: 0, y: 2.7834754}
+  - {x: 1, y: 2.7834754}
+  - {x: 0, y: 3.2015193}
+  - {x: 1, y: 3.2015193}
+  - {x: 0, y: 3.622904}
+  - {x: 1, y: 3.622904}
+  - {x: 0, y: 4.0429296}
+  - {x: 1, y: 4.0429296}
+  - {x: 0, y: 4.4568644}
+  - {x: 1, y: 4.4568644}
+  - {x: 0, y: 4.8600326}
+  - {x: 1, y: 4.8600326}
+  - {x: 0, y: 5.2477336}
+  - {x: 1, y: 5.2477336}
+  - {x: 0, y: 5.6546464}
+  - {x: 1, y: 5.6546464}
+  - {x: 0, y: 6.030197}
+  - {x: 1, y: 6.030197}
+  - {x: 0, y: 6.430396}
+  - {x: 1, y: 6.430396}
+  - {x: 0, y: 7}
+  - {x: 1, y: 7}
+  meshUVs2:
+  - {x: 0.5966247, y: 0.63910437}
+  - {x: 0.6037867, y: 0.6460831}
+  - {x: 0.59513396, y: 0.64063424}
+  - {x: 0.60229594, y: 0.647613}
+  - {x: 0.5936302, y: 0.64217746}
+  - {x: 0.60079217, y: 0.6491563}
+  - {x: 0.5921547, y: 0.6436918}
+  - {x: 0.59931666, y: 0.6506705}
+  - {x: 0.5906805, y: 0.64520466}
+  - {x: 0.59784245, y: 0.6521834}
+  - {x: 0.58926606, y: 0.6466562}
+  - {x: 0.59642804, y: 0.6536351}
+  - {x: 0.5877865, y: 0.6481745}
+  - {x: 0.5949486, y: 0.6551533}
+  - {x: 0.5862597, y: 0.6497416}
+  - {x: 0.59342194, y: 0.6567201}
+  - {x: 0.5847032, y: 0.65133905}
+  - {x: 0.5918652, y: 0.6583178}
+  - {x: 0.5831341, y: 0.6529493}
+  - {x: 0.590296, y: 0.65992814}
+  - {x: 0.58156997, y: 0.65455437}
+  - {x: 0.58873194, y: 0.66153324}
+  - {x: 0.5800285, y: 0.65613633}
+  - {x: 0.5871906, y: 0.66311496}
+  - {x: 0.5785273, y: 0.6576771}
+  - {x: 0.58568937, y: 0.66465575}
+  - {x: 0.5770837, y: 0.6591586}
+  - {x: 0.58424556, y: 0.66613746}
+  - {x: 0.5755684, y: 0.6607136}
+  - {x: 0.58273035, y: 0.66769236}
+  - {x: 0.57416993, y: 0.66214883}
+  - {x: 0.5813319, y: 0.6691276}
+  - {x: 0.5726797, y: 0.66367817}
+  - {x: 0.5798417, y: 0.6706569}
+  - {x: 0.5705586, y: 0.66585493}
+  - {x: 0.5777207, y: 0.6728337}
+  surfaceMeshVecs: []
+  leftIndentVecs:
+  - {x: 594.00183, y: 18.345713, z: 636.54865}
+  - {x: 592.5111, y: 18.355907, z: 638.0785}
+  - {x: 591.0073, y: 18.366192, z: 639.62177}
+  - {x: 589.5318, y: 18.376284, z: 641.13605}
+  - {x: 588.0576, y: 18.386364, z: 642.6489}
+  - {x: 586.64325, y: 18.396036, z: 644.1004}
+  - {x: 585.16364, y: 18.406155, z: 645.6188}
+  - {x: 583.6368, y: 18.416594, z: 647.1859}
+  - {x: 582.0803, y: 18.427242, z: 648.7833}
+  - {x: 580.5113, y: 18.437973, z: 650.3935}
+  - {x: 578.94714, y: 18.448668, z: 651.9986}
+  - {x: 577.40564, y: 18.45921, z: 653.5807}
+  - {x: 575.9044, y: 18.469475, z: 655.12146}
+  - {x: 574.4609, y: 18.479347, z: 656.6028}
+  - {x: 572.9455, y: 18.489708, z: 658.1579}
+  - {x: 571.54706, y: 18.499271, z: 659.5931}
+  - {x: 570.0568, y: 18.509462, z: 661.12244}
+  - {x: 567.9357, y: 18.523968, z: 663.2992}
+  rightIndentVecs:
+  - {x: 607.12573, y: 18.345713, z: 649.33673}
+  - {x: 605.6788, y: 18.355907, z: 650.90924}
+  - {x: 604.2191, y: 18.366192, z: 652.49554}
+  - {x: 602.7869, y: 18.376284, z: 654.052}
+  - {x: 601.356, y: 18.386364, z: 655.6071}
+  - {x: 599.9831, y: 18.396036, z: 657.09924}
+  - {x: 598.5472, y: 18.406155, z: 658.6597}
+  - {x: 597.0654, y: 18.416594, z: 660.27014}
+  - {x: 595.55426, y: 18.427242, z: 661.9125}
+  - {x: 594.03107, y: 18.437973, z: 663.5678}
+  - {x: 592.51294, y: 18.448668, z: 665.21765}
+  - {x: 591.017, y: 18.45921, z: 666.8434}
+  - {x: 589.5599, y: 18.469475, z: 668.42706}
+  - {x: 588.15826, y: 18.479347, z: 669.9502}
+  - {x: 586.6876, y: 18.489708, z: 671.5484}
+  - {x: 585.33026, y: 18.499271, z: 673.0236}
+  - {x: 583.8838, y: 18.509462, z: 674.5956}
+  - {x: 581.8251, y: 18.523968, z: 676.833}
+  middleIndentVecs:
+  - {x: 600.2057, y: 18.345713, z: 642.59375}
+  - {x: 598.71497, y: 18.355907, z: 644.1236}
+  - {x: 597.2112, y: 18.366192, z: 645.6669}
+  - {x: 595.73566, y: 18.376284, z: 647.18115}
+  - {x: 594.2615, y: 18.386364, z: 648.69403}
+  - {x: 592.84705, y: 18.396036, z: 650.1456}
+  - {x: 591.36755, y: 18.406155, z: 651.6639}
+  - {x: 589.8408, y: 18.416594, z: 653.23083}
+  - {x: 588.2842, y: 18.427242, z: 654.8284}
+  - {x: 586.715, y: 18.437973, z: 656.4387}
+  - {x: 585.15094, y: 18.448668, z: 658.0438}
+  - {x: 583.60956, y: 18.45921, z: 659.6257}
+  - {x: 582.10834, y: 18.469475, z: 661.16644}
+  - {x: 580.6646, y: 18.479347, z: 662.648}
+  - {x: 579.14935, y: 18.489708, z: 664.203}
+  - {x: 577.7509, y: 18.499271, z: 665.6382}
+  - {x: 576.2607, y: 18.509462, z: 667.16754}
+  - {x: 574.13965, y: 18.523968, z: 669.3443}
+  leftSurroundingVecs:
+  - {x: 592.56946, y: 17.996338, z: 635.1529}
+  - {x: 591.07874, y: 17.996338, z: 636.68274}
+  - {x: 589.57495, y: 17.996338, z: 638.226}
+  - {x: 588.0994, y: 17.996338, z: 639.7403}
+  - {x: 586.62524, y: 17.996338, z: 641.2532}
+  - {x: 585.2108, y: 17.996338, z: 642.70465}
+  - {x: 583.7312, y: 17.996338, z: 644.223}
+  - {x: 582.2043, y: 17.996338, z: 645.7902}
+  - {x: 580.64795, y: 17.996338, z: 647.3876}
+  - {x: 579.0789, y: 17.996338, z: 648.9977}
+  - {x: 577.5147, y: 17.996338, z: 650.60284}
+  - {x: 575.9732, y: 17.996338, z: 652.18494}
+  - {x: 574.472, y: 17.996338, z: 653.7257}
+  - {x: 573.0285, y: 17.996338, z: 655.207}
+  - {x: 571.5131, y: 17.996338, z: 656.76215}
+  - {x: 570.1147, y: 17.996338, z: 658.1973}
+  - {x: 568.62445, y: 17.996338, z: 659.7267}
+  - {x: 566.5033, y: 17.996338, z: 661.90344}
+  rightSurroundingVecs:
+  - {x: 607.8419, y: 17.996338, z: 650.0346}
+  - {x: 606.39496, y: 17.996338, z: 651.6071}
+  - {x: 604.93536, y: 17.996338, z: 653.1934}
+  - {x: 603.5032, y: 17.996338, z: 654.74994}
+  - {x: 602.07227, y: 17.996338, z: 656.305}
+  - {x: 600.69934, y: 17.996338, z: 657.7971}
+  - {x: 599.2634, y: 17.996338, z: 659.3576}
+  - {x: 597.7817, y: 17.996338, z: 660.968}
+  - {x: 596.27045, y: 17.996338, z: 662.6104}
+  - {x: 594.74725, y: 17.996338, z: 664.26575}
+  - {x: 593.2292, y: 17.996338, z: 665.9155}
+  - {x: 591.7332, y: 17.996338, z: 667.54126}
+  - {x: 590.27606, y: 17.996338, z: 669.12494}
+  - {x: 588.87445, y: 17.996338, z: 670.64813}
+  - {x: 587.4039, y: 17.996338, z: 672.24634}
+  - {x: 586.04645, y: 17.996338, z: 673.7215}
+  - {x: 584.6, y: 17.996338, z: 675.2935}
+  - {x: 582.5413, y: 17.996338, z: 677.5309}
+  leftIndentVecsSV:
+  - {x: 594.00183, y: 18.345713, z: 636.54865}
+  - {x: 592.5111, y: 18.355907, z: 638.0785}
+  - {x: 591.0073, y: 18.366192, z: 639.62177}
+  - {x: 589.5318, y: 18.376284, z: 641.13605}
+  - {x: 588.0576, y: 18.386364, z: 642.6489}
+  - {x: 586.64325, y: 18.396036, z: 644.1004}
+  - {x: 585.16364, y: 18.406155, z: 645.6188}
+  - {x: 583.6368, y: 18.416594, z: 647.1859}
+  - {x: 582.0803, y: 18.427242, z: 648.7833}
+  - {x: 580.5113, y: 18.437973, z: 650.3935}
+  - {x: 578.94714, y: 18.448668, z: 651.9986}
+  - {x: 577.40564, y: 18.45921, z: 653.5807}
+  - {x: 575.9044, y: 18.469475, z: 655.12146}
+  - {x: 574.4609, y: 18.479347, z: 656.6028}
+  - {x: 572.9455, y: 18.489708, z: 658.1579}
+  - {x: 571.54706, y: 18.499271, z: 659.5931}
+  - {x: 570.0568, y: 18.509462, z: 661.12244}
+  - {x: 567.9357, y: 18.523968, z: 663.2992}
+  rightIndentVecsSV:
+  - {x: 606.40955, y: 18.345713, z: 648.63885}
+  - {x: 604.9626, y: 18.355907, z: 650.21136}
+  - {x: 603.5029, y: 18.366192, z: 651.79767}
+  - {x: 602.07074, y: 18.376284, z: 653.3541}
+  - {x: 600.63983, y: 18.386364, z: 654.90924}
+  - {x: 599.2669, y: 18.396036, z: 656.40137}
+  - {x: 597.831, y: 18.406155, z: 657.96185}
+  - {x: 596.3492, y: 18.416594, z: 659.57227}
+  - {x: 594.8381, y: 18.427242, z: 661.2146}
+  - {x: 593.3149, y: 18.437973, z: 662.86993}
+  - {x: 591.79675, y: 18.448668, z: 664.5198}
+  - {x: 590.3008, y: 18.45921, z: 666.1455}
+  - {x: 588.8436, y: 18.469475, z: 667.7292}
+  - {x: 587.4421, y: 18.479347, z: 669.2523}
+  - {x: 585.97144, y: 18.489708, z: 670.8505}
+  - {x: 584.6141, y: 18.499271, z: 672.32574}
+  - {x: 583.1676, y: 18.509462, z: 673.8977}
+  - {x: 581.1089, y: 18.523968, z: 676.13513}
+  bridgeElement: 000000000000000000000000000000000000
+  vecsBelowTerrain: []
+  treeVecs:
+  - {x: 593.0437, y: 18.345713, z: 635.615}
+  - {x: 607.3677, y: 18.345713, z: 649.5725}
+  - {x: 591.553, y: 18.355907, z: 637.14484}
+  - {x: 605.87695, y: 18.355907, z: 651.10236}
+  - {x: 590.0492, y: 18.366192, z: 638.6881}
+  - {x: 604.37317, y: 18.366192, z: 652.6456}
+  - {x: 588.57367, y: 18.376284, z: 640.2024}
+  - {x: 602.89764, y: 18.376284, z: 654.1599}
+  - {x: 587.0995, y: 18.386364, z: 641.7153}
+  - {x: 601.42346, y: 18.386364, z: 655.6728}
+  - {x: 585.68506, y: 18.396036, z: 643.16675}
+  - {x: 600.00903, y: 18.396036, z: 657.1245}
+  - {x: 584.20544, y: 18.406155, z: 644.6851}
+  - {x: 598.52966, y: 18.406155, z: 658.64264}
+  - {x: 582.6786, y: 18.416594, z: 646.2523}
+  - {x: 597.00305, y: 18.416594, z: 660.20935}
+  - {x: 581.1222, y: 18.427242, z: 647.8497}
+  - {x: 595.44617, y: 18.427242, z: 661.8072}
+  - {x: 579.55316, y: 18.437973, z: 649.45984}
+  - {x: 593.8769, y: 18.437973, z: 663.4176}
+  - {x: 577.98895, y: 18.448668, z: 651.06494}
+  - {x: 592.3129, y: 18.448668, z: 665.0227}
+  - {x: 576.44745, y: 18.45921, z: 652.64703}
+  - {x: 590.77167, y: 18.45921, z: 666.6043}
+  - {x: 574.9462, y: 18.469475, z: 654.1878}
+  - {x: 589.27045, y: 18.469475, z: 668.1451}
+  - {x: 573.50275, y: 18.479347, z: 655.6691}
+  - {x: 587.8265, y: 18.479347, z: 669.6269}
+  - {x: 571.98737, y: 18.489708, z: 657.22424}
+  - {x: 586.31134, y: 18.489708, z: 671.18176}
+  - {x: 570.5889, y: 18.499271, z: 658.6594}
+  - {x: 584.9129, y: 18.499271, z: 672.61694}
+  - {x: 569.0987, y: 18.509462, z: 660.1888}
+  - {x: 583.42267, y: 18.509462, z: 674.1463}
+  - {x: 566.97754, y: 18.523968, z: 662.36554}
+  - {x: 581.30176, y: 18.523968, z: 676.32306}
+  detailVecs:
+  - {x: 593.9878, y: 18.345713, z: 636.52246}
+  - {x: 605.447, y: 18.345713, z: 647.6885}
+  - {x: 592.4971, y: 18.355907, z: 638.0523}
+  - {x: 603.9563, y: 18.355907, z: 649.2183}
+  - {x: 590.9933, y: 18.366192, z: 639.5956}
+  - {x: 602.4525, y: 18.366192, z: 650.7616}
+  - {x: 589.51776, y: 18.376284, z: 641.10986}
+  - {x: 600.977, y: 18.376284, z: 652.2759}
+  - {x: 588.0436, y: 18.386364, z: 642.62274}
+  - {x: 599.5028, y: 18.386364, z: 653.78876}
+  - {x: 586.6292, y: 18.396036, z: 644.0743}
+  - {x: 598.0883, y: 18.396036, z: 655.2404}
+  - {x: 585.1496, y: 18.406155, z: 645.5926}
+  - {x: 596.60895, y: 18.406155, z: 656.7586}
+  - {x: 583.62274, y: 18.416594, z: 647.1597}
+  - {x: 595.08234, y: 18.416594, z: 658.3254}
+  - {x: 582.0663, y: 18.427242, z: 648.75714}
+  - {x: 593.5255, y: 18.427242, z: 659.92316}
+  - {x: 580.49725, y: 18.437973, z: 650.3673}
+  - {x: 591.95624, y: 18.437973, z: 661.53357}
+  - {x: 578.9331, y: 18.448668, z: 651.9725}
+  - {x: 590.3922, y: 18.448668, z: 663.1386}
+  - {x: 577.3916, y: 18.45921, z: 653.5545}
+  - {x: 588.85095, y: 18.45921, z: 664.7203}
+  - {x: 575.8904, y: 18.469475, z: 655.0952}
+  - {x: 587.34973, y: 18.469475, z: 666.2611}
+  - {x: 574.44684, y: 18.479347, z: 656.5766}
+  - {x: 585.9058, y: 18.479347, z: 667.74286}
+  - {x: 572.93146, y: 18.489708, z: 658.1317}
+  - {x: 584.3907, y: 18.489708, z: 669.2977}
+  - {x: 571.533, y: 18.499271, z: 659.5669}
+  - {x: 582.99225, y: 18.499271, z: 670.7329}
+  - {x: 570.0428, y: 18.509462, z: 661.09625}
+  - {x: 581.502, y: 18.509462, z: 672.26227}
+  - {x: 567.9217, y: 18.523968, z: 663.273}
+  - {x: 579.38104, y: 18.523968, z: 674.439}
+  vegetationTris: 000000000300000001000000020000000300000000000000020000000500000003000000040000000500000002000000040000000700000005000000060000000700000004000000060000000900000007000000080000000900000006000000080000000b000000090000000a0000000b000000080000000a0000000d0000000b0000000c0000000d0000000a0000000c0000000f0000000d0000000e0000000f0000000c0000000e000000110000000f00000010000000110000000e000000100000001300000011000000120000001300000010000000120000001500000013000000140000001500000012000000140000001700000015000000160000001700000014000000160000001900000017000000180000001900000016000000180000001b000000190000001a0000001b000000180000001a0000001d0000001b0000001c0000001d0000001a0000001c0000001f0000001d0000001e0000001f0000001c0000001e000000210000001f00000020000000210000001e000000200000002300000021000000220000002300000020000000
+  vegetationTreeTris: 000000000300000001000000020000000300000000000000020000000500000003000000040000000500000002000000040000000700000005000000060000000700000004000000060000000900000007000000080000000900000006000000080000000b000000090000000a0000000b000000080000000a0000000d0000000b0000000c0000000d0000000a0000000c0000000f0000000d0000000e0000000f0000000c0000000e000000110000000f00000010000000110000000e000000100000001300000011000000120000001300000010000000120000001500000013000000140000001500000012000000140000001700000015000000160000001700000014000000160000001900000017000000180000001900000016000000180000001b000000190000001a0000001b000000180000001a0000001d0000001b0000001c0000001d0000001a0000001c0000001f0000001d0000001e0000001f0000001c0000001e000000210000001f00000020000000210000001e000000200000002300000021000000220000002300000020000000
+  doLeftSurrounding: 010101010101010101010101010101010101
+  doRightSurrounding: 010101010101010101010101010101010101
+  totalDistance: 37.35053
+  nodeSplinePoint: 0000000011000000
+  totalDistanceString: 37.35 m
+  startPrefabScript: {fileID: 0}
+  endPrefabScript: {fileID: 0}
+  startConnectionSegment: -1
+  startConnectionFlag: 0
+  endConnectionSegment: -1
+  endConnectionFlag: 0
+  startSegmentIntAdjusted: 0
+  endSegmentIntAdjusted: 0
+  tCrossingConnected: 0
+  roadMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+  roadMaterials:
+  - {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+  roadPhysicsMaterial: {fileID: 0}
+  roadPhysicsMaterials: []
+  startDir: {x: 0, y: 0, z: 0}
+  endDir: {x: 0, y: 0, z: 0}
+  startAngle: 0
+  endAngle: 0
+  startbendLeftRight: 0
+  endbendLeftRight: 0
+  connectionAdjustDistanceStart: 30
+  connectionAdjustDistanceEnd: 30
+  pivotp: {x: 0, y: 0, z: 0}
+  p1: {x: 0, y: 0, z: 0}
+  p2: {x: 0, y: 0, z: 0}
+  p3: {x: 0, y: 0, z: 0}
+  p4: {x: 0, y: 0, z: 0}
+  p5: {x: 0, y: 0, z: 0}
+  p6: {x: 0, y: 0, z: 0}
+  p7: {x: 0, y: 0, z: 0}
+  cp1: {x: 0, y: 0, z: 0}
+  cp2: {x: 0, y: 0, z: 0}
+  cp3: {x: 0, y: 0, z: 0}
+  cp4: {x: 0, y: 0, z: 0}
+  cp5: {x: 0, y: 0, z: 0}
+  cp6: {x: 0, y: 0, z: 0}
+  cp7: {x: 0, y: 0, z: 0}
+  cp8: {x: 0, y: 0, z: 0}
+  cp9: {x: 0, y: 0, z: 0}
+  cpcenter: {x: 0, y: 0, z: 0}
+  p1Circle: {x: 0, y: 0, z: 0}
+  p2Circle: {x: 0, y: 0, z: 0}
+  cpradius: 0
+  cpangle: 0
+  dp1: {x: 0, y: 0, z: 0}
+  dp2: {x: 0, y: 0, z: 0}
+  dp3: {x: 0, y: 0, z: 0}
+  dp4: {x: 0, y: 0, z: 0}
+  segPoints: []
+  testPoints: []
+  testPoints2: []
+  ODCQDODOCC: {x: 0, y: 0, z: 0}
+  OODDDOQQOQ: {x: 0, y: 0, z: 0}
+  endLeft: {x: 0, y: 0, z: 0}
+  endRight: {x: 0, y: 0, z: 0}
+  testmesh: {fileID: 1104216544}
+  surfaceMesh: {fileID: 509850443}
+  sv1: {x: 594.0019, y: 18.345713, z: 636.54865}
+  sv2: {x: 606.4095, y: 18.345713, z: 648.63885}
+  prefabIndentLeft: {x: 0, y: 0, z: 0}
+  prefabIndentRight: {x: 0, y: 0, z: 0}
+  roadIndent1: {x: 0, y: 0, z: 0}
+  tmpPerpCP: {x: 0, y: 0, z: 0}
+  tmpCP: {x: 0, y: 0, z: 0}
+  splinePos: 0.001
+  camHeight: 5
+  camSpeed: 50
+  flyOverPoints: []
+  splinePosV3: {x: 0, y: 0, z: 0}
+  markerDistances:
+  - 0
+  - 37.35053
+  osmRoadType: 
+  osmID: 0
+  osmName: 
+  osmOneWay: 0
+  osmLanes: 0
+  osmSurface: 
+  osmturnLanes: 
+  osmBridge: 0
+  osmSpeed: 
+  soData: []
+  soDataExt: []
+  sideObjectNames: []
+  selectedSO: 0
+  rebuildSos: 0
+  sosCleared: 0
+  isSideObject: 0
+  startOffsetActiveMarker: -1
+  endOffsetActiveMarker: -1
+  leftToCenterPerc: 0.5
+  splatMapActive: 0
+  splatIndex: 0
+  expandLevel: 0
+  smoothLevel: 1
+  splatOpacity: 1
+  layer: 0
+  isStatic: 1
+  tag: Untagged
+  tagInt: 0
+  castShadow: 0
+  fadeInFlag: 0
+  fadeInDistance: 0
+  fadeOutFlag: 0
+  fadeOutDistance: 0
+  doSurroundingSurfaces: 1
+  terrainDeformation: 1
+  snapToTerrain: 0
+  soSectionList1: []
+  soSectionList2: []
+  soSectionList3: []
+  soSectionList4: []
+  soSectionList5: []
+  soSectionList6: []
+  soSectionList7: []
+  soSectionList8: []
+  snapVertices: 0
+  snapOffset: 0.01
+  hasMeshCollider: 1
+  isUpdated: 1
+  forceSORefresh: 0
+  QDDDQODQQDQDQQD: 1
+  uv4Type: 0
+  detailDistance: 50
+  startDecalCollapsed: 0
+  startDecal: {fileID: 0}
+  endDecal: {fileID: 0}
+  startDecalPrefab: {fileID: 0}
+  startDecalPrefabSource: {fileID: 0}
+  endDecalCollapsed: 0
+  endDecalPrefab: {fileID: 0}
+  endDecalPrefabSource: {fileID: 0}
+  startDecalID: -1
+  endDecalID: -1
+  lastForward: {x: -0.69787186, y: 0.004772628, z: 0.7162068}
+  roadUpdate: 0
+  bounds:
+    m_Center: {x: 587.1726, y: 4500000, z: 655.969}
+    m_Extent: {x: 116.61401, y: 5500000, z: 116.864624}
+  debugVecs: []
+  debugFloats: []
+  exitExtrudeEnd: {x: 0, y: 0, z: 0}
+  exitFixedEnd: {x: 0, y: 0, z: 0}
+  exitSplitEnd: {x: 0, y: 0, z: 0}
+  splatTextureMask: {fileID: 0}
+  lockUVs: 0
+  laneData: []
+  oneWayRoad: 0
+  oneWayDirection: 1
+  laneDirectionObject: {fileID: 0}
+  rotationsAdjustedFlag: 0
+  lastRotationStartInt: 0
+  lastRotationEndInt: 0
+  spawnDirectionMarkings: 1
+  vgData: []
+  centerPivotPointsFlag: 0
+  terrainXStart: 0
+  terrainYStart: 0
+  terrainHMRows: 0
+  terrainHMCols: 0
+--- !u!4 &975630154
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975630152}
+  serializedVersion: 2
+  m_LocalRotation: {x: -0, y: -0, z: -0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 509850448}
+  m_Father: {fileID: 1687750431}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!64 &975630155
+MeshCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975630152}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 0
+  m_Enabled: 1
+  serializedVersion: 5
+  m_Convex: 0
+  m_CookingOptions: 30
+  m_Mesh: {fileID: 1923054063}
+--- !u!23 &975630156
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975630152}
+  m_Enabled: 1
+  m_CastShadows: 0
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 0
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &975630157
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 975630152}
+  m_Mesh: {fileID: 1923054063}
 --- !u!1 &1011482516
 GameObject:
   m_ObjectHideFlags: 0
@@ -14840,6 +16415,52 @@ Transform:
   m_Children: []
   m_Father: {fileID: 160052278}
   m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!28 &1023022962
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 10
+  m_Height: 2
+  m_CompleteImageSize: 112
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 4
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 112
+  _typelessdata: ffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffcc
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!1 &1044678460
 GameObject:
   m_ObjectHideFlags: 0
@@ -16508,6 +18129,1135 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!43 &1104216544
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  serializedVersion: 11
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 504
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 120
+    localAABB:
+      m_Center: {x: 587.1726, y: 18.26015, z: 656.3419}
+      m_Extent: {x: 24.620758, y: 0.28129292, z: 25.244202}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 00000600010005000600000001000700020006000700010002000800030007000800020003000900040008000900030005000b0006000a000b00050006000c0007000b000c00060007000d0008000c000d00070008000e0009000d000e0008000a0010000b000f0010000a000b0011000c00100011000b000c0012000d00110012000c000d0013000e00120013000d000f0015001000140015000f0010001600110015001600100011001700120016001700110012001800130017001800120014001a00150019001a00140015001b0016001a001b00150016001c0017001b001c00160017001d0018001c001d00170019001f001a001e001f0019001a0020001b001f0020001a001b0021001c00200021001b001c0022001d00210022001c001e0024001f00230024001e001f0025002000240025001f0020002600210025002600200021002700220026002700210023002900240028002900230024002a00250029002a00240025002b0026002a002b00250026002c0027002b002c00260028002e0029002d002e00280029002f002a002e002f0029002a0030002b002f0030002a002b0031002c00300031002b002d0033002e00320033002d002e0034002f00330034002e002f0035003000340035002f0030003600310035003600300032003800330037003800320033003900340038003900330034003a00350039003a00340035003b0036003a003b00350037003d0038003c003d00370038003e0039003d003e00380039003f003a003e003f0039003a0040003b003f0040003a003c0042003d00410042003c003d0043003e00420043003d003e0044003f00430044003e003f0045004000440045003f0041004700420046004700410042004800430047004800420043004900440048004900430044004a00450049004a00440046004c0047004b004c00460047004d0048004c004d00470048004e0049004d004e00480049004f004a004e004f0049004b0051004c00500051004b004c0052004d00510052004c004d0053004e00520053004d004e0054004f00530054004e005000560051005500560050005100570052005600570051005200580053005700580052005300590054005800590053005a005b005f005b0060005f005b005c0060005c00610060005c005d0061005d00620061005d005e00630062005d0063005f006000640060006500640060006100650061006600650061006200660062006700660062006300680067006200680069006e006a006a006e006f006a0070006b006f0070006a006b0071006c00700071006b006c0072006d00710072006c006e0073006f006f00730074006f0075007000740075006f00700076007100750076007000710077007200760077007100
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 120
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 40
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 5760
+    _typelessdata: 7224144480f88f41c9c91e4402a0fcbd13127c3f37e2fcbd0000000000000000000000000000000000000000000000001e80144405c492411d231f44d58d1dbc8af47f3f005883bc00000000000000000000000000000000000000000000803f2a0d164405c4924100a6204419495a3b42ff7f3f8b0460bb00000000000000000000000000000000000000000000803f369a174405c49241e3282244ae08343d7d987f3fb2550f3d00000000000000000000000000000000000000000000803fe2f5174480f88f41378222443bb9013e8f2d7c3f9dbbee3d0000000000000000000000000000000000000000000000000ac5134480f88f41b22b1f44feda01be56e27b3f24c700be000000000000000000000000000000000000000000000000b6201444e6d8924106851f448bdaa9bcfcda7f3f23add8bc00000000000000000000000000000000000000000000803fc2ad1544e6d89241e9072144d4495a3b41ff7f3f360560bb00000000000000000000000000000000000000000000803f9b3d1744e6d89241878d22447a78e63c31d97f3fea4fa23c00000000000000000000000000000000000000000000803f4799174480f88f41dbe62244194a053e5f077c3f8bf2f03d000000000000000000000000000000000000000000000000cc64134480f88f41778e1f44ed6b05bee3a77b3f9f3a04be00000000000000000000000000000000000000000000000078c01344f6ed9241cbe71f444fffb0bc48d87f3fef93dfbc00000000000000000000000000000000000000000000803f844d1544f6ed9241ae6a21445d4c5a3b41ff7f3fcc0760bb00000000000000000000000000000000000000000000803f30e01644f6ed92410df322443c7de93c11d87f3fc203a53c00000000000000000000000000000000000000000000803fdd3b174480f88f41614c234434f8083ea9cd7b3f35aef73d0000000000000000000000000000000000000000000000005d06134480f88f4161ef1f4490ee08be736c7b3f62a907be00000000000000000000000000000000000000000000000009621344a1029341b54820447596b5bc7bd67f3fb914e4bc00000000000000000000000000000000000000000000803f15ef1444a102934198cb21448e475a3b40ff7f3fe90260bb00000000000000000000000000000000000000000000803f87841644a1029341aa56234424f1ee3cfdd57f3fc70daa3c00000000000000000000000000000000000000000000803f34e0164480f88f41ffaf2344749a0c3ec9927b3fc366fe3d00000000000000000000000000000000000000000000000004a8124480f88f413450204437610cbee4307b3f2efe0abe000000000000000000000000000000000000000000000000b00313444617934188a92044fc7abdbc56d37f3fd1afebbc00000000000000000000000000000000000000000000803fbc901444461793416b2c224472425a3b40ff7f3f54fd5fbb00000000000000000000000000000000000000000000803ff32816444617934131ba23442ce8f03c3fd57f3fe8c3ab3c00000000000000000000000000000000000000000000803fa084164480f88f41851324447c34103e37577b3f7d7c023e0000000000000000000000000000000000000000000000007e4d124480f88f4119ad204449c60fbee4f37a3f225e0ebe0000000000000000000000000000000000000000000000002ba91244152b93416d0621447ccbbdbc27d37f3f052fecbc00000000000000000000000000000000000000000000803f36361444152b934152892244404a5a3b40ff7f3fdb0460bb00000000000000000000000000000000000000000000803f15d11544152b9341b01924445941fa3c7fd17f3fd285b43c00000000000000000000000000000000000000000000803fc22c164480f88f410473244468b3133e1e1b7b3f48c4053e000000000000000000000000000000000000000000000000ccee114480f88f41460e2144e44f13bea7b37a3fb1c811be000000000000000000000000000000000000000000000000794a1244ce3f93419a672144c608c4bc92d07f3f7036f2bc00000000000000000000000000000000000000000000803f86d71344ce3f93417dea2244d8435a3b41ff7f3ff5ff5fbb00000000000000000000000000000000000000000000803f2f751544ce3f93418f7d24448fe1fd3c03d07f3f9ccfb73c00000000000000000000000000000000000000000000803fdcd0154480f88f41e3d624449a3d173e54dd7a3f9204093e000000000000000000000000000000000000000000000000138d114480f88f4193722144cded16be25707a3f554b15be000000000000000000000000000000000000000000000000c1e811442f559341e6cb2144a66bcabcd8cd7f3fc266f8bc00000000000000000000000000000000000000000000803fd07513442f559341c64e234476465a3b41ff7f3f540460bb00000000000000000000000000000000000000000000803f591615442f559341a0e424448cd1003d74ce7f3f863abb3c00000000000000000000000000000000000000000000803f0772154480f88f41f43d2544c3e51a3ee79b7a3fc35f0c3e0000000000000000000000000000000000000000000000007829114480f88f41ced8214459951abe0c2a7a3fb4db18be00000000000000000000000000000000000000000000000024851144fe6a9341223222442de6d0bcffca7f3fbeb4febc00000000000000000000000000000000000000000000803f30121344fe6a934105b52344e94f5a3b40ff7f3fd20b60bb00000000000000000000000000000000000000000000803fa3b51444fe6a9341bc4d2544deb2023dddcc7f3f4ba5be3c00000000000000000000000000000000000000000000803f4f11154480f88f4111a72544c0a11e3e5e577a3feecd0f3e0000000000000000000000000000000000000000000000000dc5104480f88f41da3f2244283d1ebe37e2793f506b1cbe000000000000000000000000000000000000000000000000b9201144f88093412f9922448c7ed7bc03c87f3fff8e02bd00000000000000000000000000000000000000000000803fc3ad1244f8809341141c24444b455a3b41ff7f3fe8fe5fbb00000000000000000000000000000000000000000000803f27541444f8809341adb725443b8b043d4acb7f3f4004c23c00000000000000000000000000000000000000000000803fd3af144480f88f41021126441a65223e85107a3f5944133e000000000000000000000000000000000000000000000000f160104480f88f4195a62244f4de21be5e99793fbbee1fbe0000000000000000000000000000000000000000000000009ebc1044df969341e9ff2244c727debceac47f3f8ac905bd00000000000000000000000000000000000000000000803fa9491244df969341ce8224449c475a3b41ff7f3fcb0160bb00000000000000000000000000000000000000000000803ffef21344df969341442126444d54063dbbc97f3f8343c53c00000000000000000000000000000000000000000000803fab4e144480f88f41987a2644d325263e2ac8793f00b7163e00000000000000000000000000000000000000000000000049fe0f4480f88f41d60b23442c6c25be6f50793f475f23be000000000000000000000000000000000000000000000000f659104476ac93412a6523448ed2e4bcbec17f3f180209bd00000000000000000000000000000000000000000000803f03e7114476ac93410be82444a8445a3b40ff7f3f1a0160bb00000000000000000000000000000000000000000000803f4093134476ac934150892644d307083d3dc87f3f7857c83c00000000000000000000000000000000000000000000803fedee134480f88f41a4e2264490d9293e1d7f793fe01c1a3e000000000000000000000000000000000000000000000000359e0f4480f88f41726e234492d728be5b08793fc7b526be000000000000000000000000000000000000000000000000e2f90f447cc19341c6c72344206febbc81be7f3fe1380cbd00000000000000000000000000000000000000000000803fef8611447cc19341a74a254433405a3b40ff7f3f7dfc5fbb00000000000000000000000000000000000000000000803ffe3513447cc19341abee26440897093dd6c67f3f2e30cb3c00000000000000000000000000000000000000000000803fab91134480f88f41ff4727445a752d3e4a36793f356c1d3e000000000000000000000000000000000000000000000000d3410f4480f88f413fcd2344033a2cbeddbe783f4e122abe0000000000000000000000000000000000000000000000007f9d0f44b4d5934194262444b4b0eabcd1be7f3f10f60bbd00000000000000000000000000000000000000000000803f892a1144b4d5934179a92544fe445a3b41ff7f3f16ff5fbb00000000000000000000000000000000000000000000803f4bdc1244b4d5934126502744ed970e3d33c27f3f708cd43c00000000000000000000000000000000000000000000803ff737134480f88f417ba92744a7ed303ee0ed783fe0af203e000000000000000000000000000000000000000000000000d7e00e4480f88f41c7302444d39f2fbe6a75783fc7462dbe000000000000000000000000000000000000000000000000833c0f44ecea93411b8a24447eaef9bc3eb77f3f0f1f13bd00000000000000000000000000000000000000000000803f8fc91044ecea9341fe0c2644d2425a3b42ff7f3fb7fd5fbb00000000000000000000000000000000000000000000803f2c7e1244ecea93416fb627440d0c0c3da1c47f3fb799cf3c00000000000000000000000000000000000000000000803fd9d9124480f88f41c40f28440b73343e86a4783faed6233e00000000000000000000000000000000000000000000000057870e4480f88f41a18c244422e532bef52a783f8e9130be00000000000000000000000000000000000000000000000003e30e4482fe9341f5e52444986ff4bce1b97f3ffbb610bd00000000000000000000000000000000000000000000803f0f70104482fe9341d8682644e1465a3b41ff7f3f470260bb00000000000000000000000000000000000000000000803f4d27124482fe9341d9142844690e133df0bd7f3f87bfdc3c00000000000000000000000000000000000000000000803ff982124480f88f412d6e284469d8373e595a783f3210273e000000000000000000000000000000000000000000000000f7270e4480f88f4182ee24443ad336beb2ce773f6e9834be000000000000000000000000000000000000000000000000a3830e4461139441d647254481f4e4bc77c17f3fd57509bd00000000000000000000000000000000000000000000803faf10104461139441b9ca2644b7475a3b40ff7f3f5a0360bb00000000000000000000000000000000000000000000803fbaca11446113944174792844ef73203d22b07f3fd8f2f53c00000000000000000000000000000000000000000000803f6626124480f88f41c9d2284413483b3e700c783f4d722a3e00000000000000000000000000000000000000000000000036a00d4480f88f41d2792544be133bbef087773f664c36be000000000000000000000000000000000000000000000000e3fb0d441631944126d32544d8dc64bd36237f3f6ceb75bd00000000000000000000000000000000000000000000803ff0880f44163194410956274418485a3b41ff7f3ff80360bb00000000000000000000000000000000000000000000803ff846114416319441a6082944df19b03c10eb7f3ff1e2593c00000000000000000000000000000000000000000000803fa5a2114480f88f41fa61294463773f3e6bbd773ff8f52c3e0000000000000000000000000000000000000000000000007224144480f88f41c9c91e44b1b0f5bda02d7c3fefd9fcbd0000000000000000000000000000000000000000000000001e80144405c492411d231f44d10414bdb29b7f3ff77c2bbd00000000000000000000000000000000000000000000803f2a0d164405c4924100a62044bc4b5a3b41ff7f3f500760bb00000000000000000000000000000000000000000000803f369a174405c49241e32822445c6cdb3c18dc7f3f893f9f3c00000000000000000000000000000000000000000000803fe2f5174480f88f4137822244ad90013e9f2d7c3ff90eef3d00000000000000000000000000000000000000000000000003c81444b4d48f41ed211e44e6c5f9bd3a2e7c3f80aaf8bd000000000000000000000000000000000000000000000000af23154439a09241417b1e44d053573cd7bd7f3f44f32fbd00000000000000000000000000000000000000000000803fbbb0164439a0924124fe1f44e40c303d97837f3f76ac34bd00000000000000000000000000000000000000000000803fc73d184439a0924107812144c7d9953d611a7f3f95f225bd00000000000000000000000000000000000000000000803f73991844b4d48f415bda21443e0dff3d3a2e7c3fb33ff33d0000000000000000000000000000000000000000000000005721154480f88f4141c61d44508cfabb29407e3fb07feebd000000000000000000000000000000000000000000000000037d154480f88f41951f1e4443fde93dcb8b7c3f3222f0bd0000000000000000000000000000000000000000000000000f0a174480f88f4178a21f4431fde93dcb8b7c3f4522f0bd0000000000000000000000000000000000000000000000001b97184480f88f415b25214453fde93dcc8b7c3f2422f0bd000000000000000000000000000000000000000000000000c7f2184480f88f41af7e214404d3ee3d29407e3fb4a7973b00000000000000000000000000000000000000000000000036a00d4480f88f41d279254452c837be4387773ff6ac39be000000000000000000000000000000000000000000000000e3fb0d441631944126d32544ad5e03bd28af7f3f5b441bbd00000000000000000000000000000000000000000000803ff0880f44163194410956274401465a3b42ff7f3f010260bb00000000000000000000000000000000000000000000803ff846114416319441a6082944b6656e3d913e7f3fea144d3d00000000000000000000000000000000000000000000803fa5a2114480f88f41fa612944ba603e3e4387773f2de8323e000000000000000000000000000000000000000000000000a6fc0c444b1c9041ae21264470c939bed487773f369f37be00000000000000000000000000000000000000000000000053580d44e1549441027b2644bb40e9bd54ca7d3fc1fd843d00000000000000000000000000000000000000000000803f60e50e44e1549441e5fd27444b1888bd37d67e3f9aab8b3d00000000000000000000000000000000000000000000803f68a31044e154944182b0294407c5a0bc9b7b7f3fa87e773d00000000000000000000000000000000000000000000803f15ff10444b1c9041d6092a4491603c3ed487773fa7f6343e00000000000000000000000000000000000000000000000052a30c4480f88f415b7d2644fbae41be9c5e7b3fe19b0b3c000000000000000000000000000000000000000000000000fffe0c4480f88f41afd6264480eb3bbe8dfd763f6fdb403e0000000000000000000000000000000000000000000000000c8c0e4480f88f419259284489eb3bbe8afd763f64db403e000000000000000000000000000000000000000000000000144a104480f88f412f0c2a4482eb3bbe8cfd763f69db403e000000000000000000000000000000000000000000000000c1a5104480f88f4183652a4430c06cbb9c5e7b3f3dd8413e000000000000000000000000000000000000000000000000
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 587.1726, y: 18.26015, z: 656.3419}
+    m_Extent: {x: 24.620758, y: 0.28129292, z: 25.244202}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!1 &1127311379
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1127311381}
+  - component: {fileID: 1127311380}
+  m_Layer: 0
+  m_Name: Road Network
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!114 &1127311380
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1127311379}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 365290288, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  projectid: 
+  updateInt: 10
+  newSplatMapRestoreCode: 0
+  toolbarInt: 3
+  oldToolbarInt: 0
+  roadToolbarInt: 0
+  markerToolbarInt: 0
+  menuTexs:
+  - {fileID: 2800000, guid: 34aed1010b525bf4c9cfd7da35361a90, type: 3}
+  - {fileID: 2800000, guid: 32e963efb91d19147842f8bd95d6ac56, type: 3}
+  - {fileID: 2800000, guid: ffc15be4bded7b34f9f406cde082a4a2, type: 3}
+  - {fileID: 2800000, guid: 881f73f964cf5104abc91a5f657615a8, type: 3}
+  - {fileID: 2800000, guid: b2f9adc22d0fa0647880b18b89bf0872, type: 3}
+  - {fileID: 2800000, guid: 8583bfb2058e94a48801d7212430d8d1, type: 3}
+  - {fileID: 2800000, guid: a734eccac0ad8bc49950dd4fbee58611, type: 3}
+  menuGUIContents:
+  - m_Text: 
+    m_Image: {fileID: 2800000, guid: 34aed1010b525bf4c9cfd7da35361a90, type: 3}
+    m_Tooltip: Scene View Status
+    m_TextWithWhitespace: 
+  - m_Text: 
+    m_Image: {fileID: 2800000, guid: 32e963efb91d19147842f8bd95d6ac56, type: 3}
+    m_Tooltip: Add Road Object
+    m_TextWithWhitespace: 
+  - m_Text: 
+    m_Image: {fileID: 2800000, guid: ffc15be4bded7b34f9f406cde082a4a2, type: 3}
+    m_Tooltip: Add Connection Object
+    m_TextWithWhitespace: 
+  - m_Text: 
+    m_Image: {fileID: 2800000, guid: 881f73f964cf5104abc91a5f657615a8, type: 3}
+    m_Tooltip: Update Terrain
+    m_TextWithWhitespace: 
+  - m_Text: 
+    m_Image: {fileID: 2800000, guid: b2f9adc22d0fa0647880b18b89bf0872, type: 3}
+    m_Tooltip: General Settings
+    m_TextWithWhitespace: 
+  - m_Text: 
+    m_Image: {fileID: 2800000, guid: 8583bfb2058e94a48801d7212430d8d1, type: 3}
+    m_Tooltip: Side Object Manager
+    m_TextWithWhitespace: 
+  - m_Text: 
+    m_Image: {fileID: 2800000, guid: a734eccac0ad8bc49950dd4fbee58611, type: 3}
+    m_Tooltip: Info
+    m_TextWithWhitespace: 
+  subMenuTexs: []
+  cprefab: {fileID: 0}
+  nodeHandleTexture: {fileID: 0}
+  lockedTexture: {fileID: 2800000, guid: 8fb7d6b5f8b40f34e8048f47afa20f2a, type: 3}
+  unLockedTexture: {fileID: 2800000, guid: eb319a63188c2d44bacc8572c8a2111a, type: 3}
+  favOffTexture: {fileID: 0}
+  favOffFreeTexture: {fileID: 0}
+  favOnTexture: {fileID: 0}
+  selRoadTexture: {fileID: 2800000, guid: 46e81e5d2c8b2144582558b65e45db86, type: 3}
+  headerTexture: {fileID: 2800000, guid: 16ef664a0f7023c4a94fa58f50bf2899, type: 3}
+  sceneGUITex: {fileID: 0}
+  soIcon: {fileID: 0}
+  closeIcon: {fileID: 0}
+  refreshIcon: {fileID: 0}
+  refreshIconOff: {fileID: 0}
+  roadObjectsParent: {fileID: 1687750431}
+  connectionObjectsParent: {fileID: 1268006085}
+  OCQQODQOOC: {fileID: 0}
+  roadTypes:
+  - roadTypeName: Default Road
+    id: 0
+    timestamp: 1450386558.4872544
+    roadWidth: 5
+    advancedWidthSettings: 0
+    faceDistance: 4
+    angleTreshold: 45
+    uvTiling: 1
+    uv4Type: 0
+    type: 0
+    detailDistance: 50
+    planarUVs: 0
+    outerIndent: 0
+    roadShapeDataActive: 0
+    roadShapeData:
+      nodes: []
+      hardEdge: 
+      priorityNodeIndexLeft: 0
+      priorityNodeIndexRight: 0
+      nodesV3: []
+      lanes: []
+      leftLanes: 0
+      rightLanes: 0
+      symmetrical: 0
+      leftSidewalkOffset: 0
+      rightSidewalkOffset: 0
+      outerLaneMarkingLeftIndex: 0
+      includeOuterlaneLeftInShape: 0
+      includeOuterlaneRightInShape: 0
+      outerLaneMarkingRightIndex: 0
+      outerOuterLaneMarkingLeftIndex: 0
+      outerOuterLaneMarkingRightIndex: 0
+      selectedNode: 0
+      selectedLaneNode: 0
+      isSymmetrical: 0
+      isset: 0
+    excludeFromTrafficAI: 0
+    minSpeed: 0
+    maxSpeed: 0
+    speedLimit: 0
+    speedLimitConnections: 0
+    roadShape: []
+    roadShapeExt: []
+    roadShapeExt2: []
+    doConnectionTri: 
+    doConnectionTriExt: 
+    roadShapeUVs: []
+    roadShapeExtUVs: []
+    roadShapeExtUVs2: []
+    roadShapeUVs2: []
+    preserveUVs: 0
+    hardEdge: 
+    roadShapeVecsString: 
+    defaultSidewalk: 0
+    sidewalks: 0
+    sidewalkHeight: 0.2
+    sidewalkWidth: 2
+    crosswalks: 0
+    crosswalkIntervals: 0
+    crosswalksIntersections: 0
+    crosswalkPrefab: {fileID: 0}
+    crosswalkHeightOffset: 0
+    crosswalkType: 0
+    crosswalkDecal: {fileID: 0}
+    roadMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+    roadMaterials: []
+    roadPhysicsMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+    roadPhysicsMaterials: []
+    connectionMaterial: {fileID: 2100000, guid: 3c555588afad81d428ad1704d5d015a7, type: 2}
+    isSideObject: 0
+    isCustomRoad: 0
+    subSegments: 0
+    soData: []
+    soDataExt: []
+    soDataLog: []
+    layer: 0
+    isStatic: 0
+    tag: Untagged
+    renderingLayerMask: 0
+    splatMapActive: 0
+    splatIndex: 0
+    expandLevel: 1
+    smoothLevel: 1
+    splatOpacity: 1
+    followTerrainContours: 0
+    terrainContoursOffset: 0
+    terrainDeformation: 1
+    defaultIndent: 3
+    defaultSurrounding: 3
+    maxRoadheight: 0
+    maxTerrainHeightOffset: 0
+    minTerrainHeightDistance: 0
+    maxTerrainHeightDistance: 0
+    castShadow: 0
+    randomnessFlag: 0
+    randomYPosition: 0
+    randomMinYPosition: 0
+    randomMaxYPosition: 0
+    minRandomYPositionDistance: 0
+    maxRandomYPositionDistance: 0
+    randomMinRotation: 0
+    randomMaxRotation: 0
+    minRandomRotationDistance: 0
+    maxRandomRotationDistance: 0
+    vegetationStudioMaskLineActive: 0
+    vegetationStudioGrassPerimeter: 0
+    vegetationStudioPlantPerimeter: 0
+    vegetationStudioTreePerimeter: 0
+    vegetationStudioObjectPerimeter: 0
+    vegetationStudioLargeObjectPerimeter: 0
+    vegetationStudioBiomeMaskActive: 0
+    vegetationStudioBiomeMaskDistance: 0
+    vegetationStudioBiomeMaskBlendDistance: 0
+    vegetationStudioBiomeMaskNoiseScale: 0
+    decalPresets: []
+    decalClassPresets: []
+    defaultRamp: 0
+    extrusionType: 0
+    extrusionDistance: 0
+    fixedDistance: 0
+    connectionAngle: 0
+    connectionRadius: 0
+    oneWay: 0
+    cornerRadiusMainRoad: 0
+    cornerSementsMainRoad: 0
+    cornerRadiusSecondaryRoad: 0
+    cornerRadiusSecondaryCurvature: 0
+    cornerSementsSecondaryRoad: 0
+    mainRoadsOnly: 0
+    isRoadShape: 0
+    controlType: 0
+    vertexColor: {r: 0, g: 0, b: 0, a: 0}
+    trafficPosts: []
+    activeTrafficPostIndex: -1
+    showTrafficPosts: 0
+    materialCreator: 0
+    synchRoadWidth: 1
+    totalLanes: 0
+    laneWidth: 3.5
+    shoulderWidthLeft: 1
+    shoulderWidthRight: 1
+    leftLineMarkingWidth: 0.15
+    rightLineMarkingWidth: 0.15
+    leftLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    rightLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    leftLineMarkingStyle: 0
+    rightLineMarkingStyle: 0
+    leftLineMarkingSize: 2
+    rightLineMarkingSize: 2
+    leftLineMarkingInterval: 2
+    rightLineMarkingInterval: 2
+    laneMarkingStyle: 1
+    LaneMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    laneMarkingWidth: 0.15
+    laneMarkingSize: 2
+    laneMarkingInterval: 2
+    medianIsland: 0
+    medianWidth: 0.5
+    medianLineMarkingStyle: 0
+    medianLineMarkingWidth: 0.15
+    medianLineMarkingSize: 2
+    medianLineMarkingInterval: 2
+    medianLineMarkingSpace: 0.15
+    medianLeftLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    medianRightLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    materialType: 0
+    baseTexture: {fileID: 0}
+    baseTextureSize: 5
+    baseTexture2: {fileID: 0}
+    normalMap: {fileID: 0}
+    pbrTexture: {fileID: 0}
+    pbrLaneStrength: 0
+    pbrCurveStrength: 0
+    noiseTexture: {fileID: 0}
+    noiseTexture2: {fileID: 0}
+    linesTexture: {fileID: 0}
+    linesTextureSize: 5
+    linesNormalMapBlend: 0.5
+    normalMapScale: 1
+    metallicScale: 1
+    smoothnessScale: 1
+    aoScale: 1
+    lineMaskQuality: 2
+  selectedRoadType: 0
+  selectedNewRoadType: 0
+  inspRoadTypes:
+  - roadTypeName: Default Road
+    id: 0
+    timestamp: 1450386558.4872544
+    roadWidth: 5
+    advancedWidthSettings: 0
+    faceDistance: 4
+    angleTreshold: 45
+    uvTiling: 1
+    uv4Type: 0
+    type: 0
+    detailDistance: 50
+    planarUVs: 0
+    outerIndent: 0
+    roadShapeDataActive: 0
+    roadShapeData:
+      nodes: []
+      hardEdge: 
+      priorityNodeIndexLeft: 0
+      priorityNodeIndexRight: 0
+      nodesV3: []
+      lanes: []
+      leftLanes: 0
+      rightLanes: 0
+      symmetrical: 0
+      leftSidewalkOffset: 0
+      rightSidewalkOffset: 0
+      outerLaneMarkingLeftIndex: 0
+      includeOuterlaneLeftInShape: 0
+      includeOuterlaneRightInShape: 0
+      outerLaneMarkingRightIndex: 0
+      outerOuterLaneMarkingLeftIndex: 0
+      outerOuterLaneMarkingRightIndex: 0
+      selectedNode: 0
+      selectedLaneNode: 0
+      isSymmetrical: 0
+      isset: 0
+    excludeFromTrafficAI: 0
+    minSpeed: 0
+    maxSpeed: 0
+    speedLimit: 0
+    speedLimitConnections: 0
+    roadShape: []
+    roadShapeExt: []
+    roadShapeExt2: []
+    doConnectionTri: 
+    doConnectionTriExt: 
+    roadShapeUVs: []
+    roadShapeExtUVs: []
+    roadShapeExtUVs2: []
+    roadShapeUVs2: []
+    preserveUVs: 0
+    hardEdge: 
+    roadShapeVecsString: 
+    defaultSidewalk: 0
+    sidewalks: 0
+    sidewalkHeight: 0.2
+    sidewalkWidth: 2
+    crosswalks: 0
+    crosswalkIntervals: 0
+    crosswalksIntersections: 0
+    crosswalkPrefab: {fileID: 0}
+    crosswalkHeightOffset: 0
+    crosswalkType: 0
+    crosswalkDecal: {fileID: 0}
+    roadMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+    roadMaterials: []
+    roadPhysicsMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+    roadPhysicsMaterials: []
+    connectionMaterial: {fileID: 2100000, guid: 3c555588afad81d428ad1704d5d015a7, type: 2}
+    isSideObject: 0
+    isCustomRoad: 0
+    subSegments: 0
+    soData: []
+    soDataExt: []
+    soDataLog: []
+    layer: 0
+    isStatic: 0
+    tag: Untagged
+    renderingLayerMask: 0
+    splatMapActive: 0
+    splatIndex: 0
+    expandLevel: 1
+    smoothLevel: 1
+    splatOpacity: 1
+    followTerrainContours: 0
+    terrainContoursOffset: 0
+    terrainDeformation: 1
+    defaultIndent: 3
+    defaultSurrounding: 3
+    maxRoadheight: 0
+    maxTerrainHeightOffset: 0
+    minTerrainHeightDistance: 0
+    maxTerrainHeightDistance: 0
+    castShadow: 0
+    randomnessFlag: 0
+    randomYPosition: 0
+    randomMinYPosition: 0
+    randomMaxYPosition: 0
+    minRandomYPositionDistance: 0
+    maxRandomYPositionDistance: 0
+    randomMinRotation: 0
+    randomMaxRotation: 0
+    minRandomRotationDistance: 0
+    maxRandomRotationDistance: 0
+    vegetationStudioMaskLineActive: 0
+    vegetationStudioGrassPerimeter: 0
+    vegetationStudioPlantPerimeter: 0
+    vegetationStudioTreePerimeter: 0
+    vegetationStudioObjectPerimeter: 0
+    vegetationStudioLargeObjectPerimeter: 0
+    vegetationStudioBiomeMaskActive: 0
+    vegetationStudioBiomeMaskDistance: 0
+    vegetationStudioBiomeMaskBlendDistance: 0
+    vegetationStudioBiomeMaskNoiseScale: 0
+    decalPresets: []
+    decalClassPresets: []
+    defaultRamp: 0
+    extrusionType: 0
+    extrusionDistance: 0
+    fixedDistance: 0
+    connectionAngle: 0
+    connectionRadius: 0
+    oneWay: 0
+    cornerRadiusMainRoad: 0
+    cornerSementsMainRoad: 0
+    cornerRadiusSecondaryRoad: 0
+    cornerRadiusSecondaryCurvature: 0
+    cornerSementsSecondaryRoad: 0
+    mainRoadsOnly: 0
+    isRoadShape: 0
+    controlType: 0
+    vertexColor: {r: 0, g: 0, b: 0, a: 0}
+    trafficPosts: []
+    activeTrafficPostIndex: -1
+    showTrafficPosts: 0
+    materialCreator: 0
+    synchRoadWidth: 1
+    totalLanes: 0
+    laneWidth: 3.5
+    shoulderWidthLeft: 1
+    shoulderWidthRight: 1
+    leftLineMarkingWidth: 0.15
+    rightLineMarkingWidth: 0.15
+    leftLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    rightLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    leftLineMarkingStyle: 0
+    rightLineMarkingStyle: 0
+    leftLineMarkingSize: 2
+    rightLineMarkingSize: 2
+    leftLineMarkingInterval: 2
+    rightLineMarkingInterval: 2
+    laneMarkingStyle: 1
+    LaneMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    laneMarkingWidth: 0.15
+    laneMarkingSize: 2
+    laneMarkingInterval: 2
+    medianIsland: 0
+    medianWidth: 0.5
+    medianLineMarkingStyle: 0
+    medianLineMarkingWidth: 0.15
+    medianLineMarkingSize: 2
+    medianLineMarkingInterval: 2
+    medianLineMarkingSpace: 0.15
+    medianLeftLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    medianRightLineMarkingColor: {r: 1, g: 1, b: 1, a: 1}
+    materialType: 0
+    baseTexture: {fileID: 0}
+    baseTextureSize: 5
+    baseTexture2: {fileID: 0}
+    normalMap: {fileID: 0}
+    pbrTexture: {fileID: 0}
+    pbrLaneStrength: 0
+    pbrCurveStrength: 0
+    noiseTexture: {fileID: 0}
+    noiseTexture2: {fileID: 0}
+    linesTexture: {fileID: 0}
+    linesTextureSize: 5
+    linesNormalMapBlend: 0.5
+    normalMapScale: 1
+    metallicScale: 1
+    smoothnessScale: 1
+    aoScale: 1
+    lineMaskQuality: 2
+  inspRoadTypeInts: 00000000
+  roadTypesSoFoldOutActive: 1
+  decalPresets: []
+  roadTypesDecalsFoldOutActive: 1
+  roadWidth: 5
+  roadMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+  crossingMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+  roundAboutMaterial: {fileID: 2100000, guid: 55e19257e99adea4380d1160ee92af9f, type: 2}
+  roundAboutConnectionMaterial: {fileID: 0}
+  roundAboutRoadMaterial: {fileID: 2100000, guid: f182e2714eb8a714a99ed091081ce16c, type: 2}
+  sidewalkMaterial: {fileID: 0}
+  targetMaterial: {fileID: 0}
+  sourceTerrain: {fileID: 0}
+  roadMaterials:
+  - dirt material
+  - road material
+  connectionMaterials:
+  - crossing material
+  selectedMaterial: 0
+  selectedConnectionMaterial: 0
+  materials: []
+  selectedRoadRoadType: 1
+  roadOptions: 1
+  sidewalkOptions: 0
+  markerOptions: 1
+  showRoadSideObjects: 0
+  markerSOOptions: 1
+  roadTerrainOptions: 1
+  camFlyOver: 1
+  advancedRoadOptions: 1
+  advancedMarkerOptions: 1
+  selectedRoadMaterial: 0
+  roadTextureInfoIndex: 0
+  selectedRoadTexture: {fileID: 0}
+  selectedRoadWidth: 0
+  selectedRoadLeftOffset: 0
+  selectedRoadRightOffset: 0
+  selectedRoadLeftInnerOffset: 0
+  selectedRoadRightInnerOffset: 0
+  selectedCrossingMaterial: 0
+  crossingTextureInfoIndex: 0
+  handleSelection: 1
+  positionHandleSelection: 1
+  markerDirXZ: 0
+  markerDirXZInt: 0
+  defaultCrossing: {fileID: 0}
+  defaultTCrossing: {fileID: 0}
+  defaultCulDeSac: {fileID: 0}
+  defaultRoundabout: {fileID: 0}
+  tex: {fileID: 0}
+  infoTexture: {fileID: 0}
+  infoTexture2: {fileID: 0}
+  infoTextures: []
+  plusSignTexture: {fileID: 1726830708}
+  minSignTexture: {fileID: 1023022962}
+  signPostHeaderBG: {fileID: 891506744}
+  signPostListBG: {fileID: 955425985}
+  signPostListSelBG: {fileID: 1910859036}
+  editorSkin: 0
+  showAllPrefabs: 1
+  standardPrefabsFlag: 0
+  sceneSettingsFoldOut: 0
+  sceneRoadsFoldOut: 0
+  scenePrefabsFoldOut: 0
+  sidewalksFoldOut: 0
+  terrainManagementFoldOut: 0
+  importRoadDataFoldOut: 0
+  lodGroupsFoldOut: 0
+  defaultMaterialsFoldOut: 0
+  aiTrafficFoldout: 0
+  projectSettingsFoldout: 0
+  kmlFlag: 0
+  osmFlag: 0
+  useOSMHeights: 0
+  heightRatio: 1
+  dynamicPrefabsFoldOut: 1
+  customPrefabsFoldOut: 1
+  dynamicFavList: []
+  customFavList: []
+  prefabsDisplayType: 0
+  ignoreTerrainAlerts: 0
+  osmTerrainTopLon: 0
+  osmTerrainBottomLon: 0
+  osmTerrainLeftLat: 0
+  osmTerrainRightLat: 0
+  terrainCheckDone: 1
+  terrainMinIndent: 3.6621094
+  terrainCellSize: 2.4414062
+  minIndent: 3.6621094
+  minSurrounding: 3
+  surroundingHeightFactor: 0.5
+  terrainCellAngleThreshold: 90
+  terrainCellHeightThreshold: 25
+  maxIndentSurrounding: 50
+  terrainY: -2
+  terrainDetailSplatX: 0.48828125
+  terrainDetailSplatY: 0.48828125
+  detailOffsetVec: {x: 0.48828125, y: 0, z: 0.48828125}
+  raise: 0
+  baseVector: {x: 0, y: 0, z: 0}
+  mirrorCrossings: 1
+  terrainNames:
+  - All Terrains
+  - Terrain
+  terrainObjects:
+  - {fileID: 0}
+  - {fileID: 146611572}
+  terrainSplatTextures:
+  - Splat 1 - NewLayer
+  - Splat 2 - NewLayer
+  activeTerrain: {fileID: 146611572}
+  activeTerrainY: -2
+  selectedTerrain: 0
+  selectedRoadsOnly: 0
+  terrainDone: 0
+  enableBackWithoutRestore: 0
+  detailDistance: 3
+  treeDistance: 5
+  doHeightmap: 1
+  doTrees: 1
+  soTrees: 1
+  doDetail: 1
+  terrainRect:
+    serializedVersion: 2
+    x: 0
+    y: 0
+    width: 1000
+    height: 1000
+  tunnelObjects: []
+  surfaceObjects: []
+  preserveTerrainFloat: 1
+  terrainSmoothIndentDistance: 1
+  terrainSmoothSurroundingDistance: 1
+  indentSmoothStep: 0
+  surroundingSmoothStep: 0
+  terrainRaycastHeight: 100
+  doTangents: 1
+  doLightmapUVs: 0
+  doLODGroups: 0
+  doSplatmaps: 0
+  sLayer: 31
+  terrainHits: []
+  osmCrossingPoints: []
+  cornerPresets: []
+  sidewalkPresets: []
+  sidewalks: []
+  selectedSidewalk: 0
+  selectedRoadTypeSidewalk: 0
+  osmMotorway: 0
+  osmMotorwayLink: 0
+  osmTrunk: 0
+  osmPrimary: 0
+  osmSecondary: 0
+  osmTertiary: 0
+  osmUnclassified: 0
+  osmResidential: 0
+  osmService: 0
+  osmTrack: 0
+  osmPath: 0
+  osmWalkway: 0
+  osmRaceway: 0
+  osmHighwayStringInt: 0
+  osmMotorwayFlag: 1
+  osmMotorwayLinkFlag: 1
+  osmTrunkFlag: 1
+  osmPrimaryFlag: 1
+  osmSecondaryFlag: 1
+  osmTertiaryFlag: 1
+  osmUnclassifiedFlag: 1
+  osmResidentialFlag: 1
+  osmServiceFlag: 1
+  osmTrackFlag: 1
+  osmPathFlag: 1
+  osmWalkwayFlag: 0
+  osmRacewayFlag: 1
+  osmHighwayString: 
+  osmInsertFlexConnectors: 0
+  kmlRoadType: 0
+  roadDataScale: 1
+  lodGroups: 0
+  LODLevels: 4
+  LODLevelValues:
+  - 0.6
+  - 0.4
+  - 0.2
+  - 0
+  LODLevelResolution:
+  - 0.9
+  - 0.8
+  - 0.6
+  - 0.4
+  embedRoadShape: 0
+  hideSurfaces: 1
+  showSurfaces: 0
+  useLightProbes: 0
+  hideLockedObjects: 0
+  OCOQDQODDO: 0
+  isInBuildMode: 0
+  progressFlag: 0
+  progressTerrain: 1
+  progressStatus: 1
+  progressMax: 1
+  roadSoObjects: []
+  QOQDQOOQDDQOOQ: []
+  sideObjectNames: []
+  selSideObject: 0
+  selSubSideObject: 0
+  soID: 
+  sideObjectName: 
+  sideObjectType: 0
+  sideObjectSource: {fileID: 0}
+  soEndObject: {fileID: 0}
+  sideObjectTerrainVegetationInt: 0
+  prefabChildHandling: 0
+  sideObjectDistance: 1
+  soYAxisRotation: 0
+  soSidewaysDistance: 0
+  soSidewaysDistanceHandling: 0
+  soDensity: 1
+  soOffset: 0
+  soTerrainAligment: 0
+  soCombine: 0
+  soWeld: 0
+  soControllerType: 0
+  soMaterial: {fileID: 0}
+  soXPosition: 0
+  soYPosition: 0
+  soMarkerActive: 1
+  enableSOHandles: 1
+  enableShapeNodeHandles: 0
+  enableSOShapeNodeHandles: 0
+  displayCriticalPoints: 1
+  highlightRoad: 1
+  highlightMarkerSection: 1
+  highlightIndents: 1
+  highlightSurroundings: 1
+  tempHighlights: 0
+  tempHighlightRoad: 0
+  tempHighlightIndents: 0
+  tempHighlightSurroundings: 0
+  highlightSideObject: 1
+  highlightRoadColor: {r: 0.39, g: 0.53, b: 0.9, a: 0.1}
+  highlightMarkerColor: {r: 0.6, g: 0.15, b: 0.15, a: 0.25}
+  highlightIndentColor: {r: 1, g: 1, b: 1, a: 0.1}
+  highlightSurroundingColor: {r: 1, g: 1, b: 1, a: 0.05}
+  highlightSurfacesDrag: 0
+  onlyShowSelectedRoad: 0
+  soDeformationObjects: []
+  soSplatmapObjects: []
+  buildSOinEditMode: 1
+  tangentsInEditMode: 0
+  calculateSmoothNormals: 1
+  importSideObjectsAlert: 0
+  importRoadPresetsAlert: 1
+  importCrossingPresetsAlert: 0
+  importSidewalkPresetsAlert: 1
+  updateSideObjectsAlert: 0
+  updateRoadPresetsAlert: 0
+  updateCrossingPresetsAlert: 0
+  updateSidewalkPresetsAlert: 0
+  waypointDistance: 10
+  RoadObjectsSoUpdates: []
+  connectionObjects: []
+  connectionSWObjects: []
+  assetsFolderID: 
+  meshSurface: {fileID: 0}
+  meshTerrainCollider: {fileID: 0}
+  markerScale: 1
+  markerDistance: 200
+  minMarkerDistance: 100
+  maxMarkerDistance: 500
+  debugFlag: 0
+  leftTHandles: []
+  rightTHandles: []
+  roadNetworkY: 0
+  ignoreMinIndents: 0
+  zoomStart: {x: 0, y: 0, z: 0}
+  zoomEnd: {x: 0, y: 0, z: 0}
+  lookAtStart: {x: 0, y: 0, z: 0}
+  lookAtEnd: {x: 0, y: 0, z: 0}
+  zoomRot: {x: 0, y: 0, z: 0, w: 0}
+  zoomStartTime: 0
+  hideSurfaceHandles: 0
+  tempHideSurfaceHandles: 1
+  dirtyBool: 0
+  dirtyOnSceneBool: 0
+  forceRoadNetworkSelect: 0
+  OCQCQCOOCD: 1
+  OCQQODQOOCScript: {fileID: 0}
+  OOOOQQDQDQCrossingsScript: {fileID: 0}
+  OOOOQQDQDQScript: {fileID: 0}
+  OCQQODQOOCElement: -1
+  OQDDQOCDCC: -1
+  OOOOQOCQDO: {fileID: 975630153}
+  OOOQQOOCCD: {fileID: 975630153}
+  OOCODOCDQO: {fileID: 0}
+  OQDQQQDCCO: 0
+  selectedRoadSOMarker: -1
+  selectedMarkerNode: -1
+  selectedMarkerNodes: 
+  selectedMarkerSONode: -1
+  selectedMarkerSONodes: 
+  selectedObjects:
+  - {fileID: 137682296}
+  selectedExitRoad: -1
+  newRoadFlag: 0
+  roadTypeUpdateFlag: 1
+  roadUpdateDragFlag: 0
+  mouseDragFlag: 0
+  roadScripts: []
+  prefabScripts: []
+  globalGridActive: 0
+  gridGUIActive: 0
+  globalGridColor: {r: 0.35, g: 0.5, b: 0.9, a: 0.9}
+  globalGridSize: 10
+  globalGridRadius: 1000
+  globalGridRotation: 0
+  gridOffset: {x: 0, y: 0}
+  ggTL: {x: 0, y: 0, z: 0}
+  ggBL: {x: 0, y: 0, z: 0}
+  ggBR: {x: 0, y: 0, z: 0}
+  localGridActive: 0
+  localGrids: []
+  selectedLocalGrid: 0
+  fbxExport: 0
+  sw:
+    name: 
+    id: 0
+    timestamp: 0
+    layer: 0
+    sidewalkWidth: 1.5
+    curbHeight: 0.25
+    curbDepth: 0.25
+    beveledCurb: 0
+    beveledHeight: 0
+    beveledDepth: 0
+    outerCurb: 0
+    roadSideCurbUVControl: 0
+    outerSideCurbUVControl: 0
+    material: {fileID: 0}
+    pavementMaterial: {fileID: 0}
+    hardEdges: 0
+    hardEdgePadding: 0
+    shape: []
+    shapePercentages: []
+    shapeCurbPercentages: []
+    sidewalkUVs: []
+    curbUVs: []
+    doConnectionTri: 
+    tileRect:
+      serializedVersion: 2
+      x: 0
+      y: 0
+      width: 0
+      height: 0
+    tileSize: 1
+    tiling: 1
+    uvRatio: 1
+    minEnd: 1
+    maxEnd: 1
+    lockUVs: 0
+    planarUVs: 0
+    planarTileSize: 1
+    planarTiling: {x: 1, y: 1}
+    planarUVRatioX: 1
+    planarUVRatioY: 1
+    cornerRadius: 1
+    defaultCornerRadius: 1
+    cornerSegments: 5
+    defaultCornerSegments: 5
+    innerSegmentDistance: 0.5
+    pavementIndex: 2
+    pavementSize: 0
+    curbVecCount: 0
+    subdivision: 0
+    crosswalkPavement: 0
+    crosswalkPavementCurb: 0
+    includeOuterStrip: 0
+    useCrosswalkUVs: 0
+    crosswalkLevelDistance: 0.5
+    crosswalkdepth: 1
+    crosswalkUVs: []
+    crosswalkLevelYLeft: 0.9
+    crosswalkLevelYRight: 0.1
+    crosswalkStripYLeft: 0.95
+    crosswalkStripYRight: 0.05
+    crosswalkSize: 5
+    crosswalkWidth: 1
+    crosswalkMinHeight: 0.02
+    crosswalkMaxHeight: 0.05
+    bottomInnerDistance: 0
+    topInnerDistance: 0
+    bottomStripDistance: 0
+    topStripDistance: 0
+    yPositions: []
+    realPavementIndex: 0
+    realColCount: 0
+    crosswalkOuterUVX: 0
+    crosswalkOuterOffset: 0
+    crosswalkOuterStripOffset: 0
+    crosswalkStripUVX: 0
+    texSizeRatio: 1
+    castShadow: 1
+    isStatic: 1
+  roadUpdated: 0
+  clampUVs: 1
+  soCategoryInt: 0
+  soRoadCategoryInt: 0
+  minRoadWidth: 1
+  maxRoadWidth: 75
+  maxCurbHeight: 0.5
+  maxRoundAboutWidth: 60
+  maxRoundAboutRadius: 80
+  minCornerRadius: 0.5
+  maxCornerRadius: 5
+  flexConnectorRadiusMultiplier: 1
+  SoTestObject: {fileID: 0}
+  lockRoadNetwork: 0
+  showNotifications: 1
+  multipleTerrainsWarning: 0
+  OODCQQCCCD: []
+  OOCQQQCOCC: []
+  textureCounter: 0
+  vegetationStudio: 0
+  vegetationStudioPro: 0
+  vegetationStudioActive: 0
+  vegetationStudioMaskLineActive: 1
+  vegetationStudioGrassPerimeter: 2
+  vegetationStudioPlantPerimeter: 3
+  vegetationStudioTreePerimeter: 4
+  vegetationStudioObjectPerimeter: 3
+  vegetationStudioLargeObjectPerimeter: 4
+  vegetationStudioGrassPerimeterMax: 1
+  vegetationStudioPlantPerimeterMax: 3
+  vegetationStudioTreePerimeterMax: 4
+  vegetationStudioObjectPerimeterMax: 3
+  vegetationStudioLargeObjectPerimeterMax: 4
+  vegetationStudioBiomeMaskActive: 0
+  vegetationStudioBiomeMaskDistance: 0
+  vegetationStudioBiomeMaskBlendDistance: 0
+  vegetationStudioBiomeMaskNoiseScale: 0
+  aiTraffic: 0
+  aiMatchingLanesOnly: 1
+  aiconnectNonMatchinglaneCounts: 1
+  aiIgnoreConnections: 1
+  displayLaneData: 0
+  laneDataDisplayDistance: 100
+  rightHandDriving: 1
+  leftLaneHandleColour: {r: 0.1, g: 0.1, b: 0.1, a: 0.75}
+  rightLaneHandleColour: {r: 1, g: 1, b: 1, a: 0.75}
+  laneHandleSelectedColour: {r: 1, g: 1, b: 0, a: 0.5}
+  roadUvThreshold: 1750
+  updateQueue: 110686512
+  scanPresetsFlag: 0
+  scanRPFlag: 1
+  logChange: 0
+  debugMode: 0
+  RoadNetworkInitFlag: 1
+  excludeFromSelection: []
+  addExcludeFromSelection: {fileID: 0}
+  shapeUVColor: {r: 0, g: 0, b: 0, a: 1}
+  startCapColor: {r: 0.35, g: 0.5, b: 0.9, a: 1}
+  endCapColor: {r: 0.35, g: 0.5, b: 0.9, a: 1}
+  soSectionMaterial: {fileID: 0}
+  v32b4Flag: 1
+  ctrlKey: 1
+  soSectionInstance: {fileID: 0}
+  ignoreFlexConnectorUpdate: 0
+  surfaceChangeFlag: 0
+  waterLevel: 0
+  runtimeAIFlag: 1
+  runtimeRoadNetworkFlag: 1
+  resourcesFolderName: Resources
+  cornerRadiusMainRoad: 3
+  cornerSementsMainRoad: 6
+  cornerRadiusSecondaryRoad: 3
+  cornerRadiusSecondaryCurvature: 0.5
+  cornerSementsSecondaryRoad: 6
+  surfaceMaterial: {fileID: 2100000, guid: 6df83606ee896204ea5f2925b610f5fb, type: 2}
+  postInstances: []
+  synchSideObjects: 1
+  onSaleFlag: 0
+  onSalePrice: 
+  onSalePercentage: 
+  onSaleString: 
+  onSaleDate: 
+--- !u!4 &1127311381
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1127311379}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 1268006085}
+  - {fileID: 1687750431}
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
 --- !u!1 &1195994492 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1874016409628111971, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
@@ -16985,6 +19735,63 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!1 &1268006084
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1268006085}
+  - component: {fileID: 1268006087}
+  - component: {fileID: 1268006086}
+  m_Layer: 0
+  m_Name: Connection Objects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1268006085
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1268006084}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 1127311381}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1268006086
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1268006084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1994553136, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+--- !u!114 &1268006087
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1268006084}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 1419717442, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1269689812 stripped
 GameObject:
   m_CorrespondingSourceObject: {fileID: 1873806213846786911, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
@@ -17449,6 +20256,133 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 7861517811544084977, guid: f27df4fc6d494bb49b7ef4cef9aca0e8, type: 3}
   m_PrefabInstance: {fileID: 714955302}
   m_PrefabAsset: {fileID: 0}
+--- !u!1 &1382866081
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1382866082}
+  - component: {fileID: 1382866086}
+  - component: {fileID: 1382866085}
+  - component: {fileID: 1382866084}
+  - component: {fileID: 1382866083}
+  m_Layer: 0
+  m_Name: Door Block
+  m_TagString: X Teleporter
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1382866082
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382866081}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 1.104, z: -0.682}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 799098592}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1382866083
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382866081}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 12e3f9d6f7ce39e4ca2f71b6283a0b49, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  zPositionGuide: 0
+  xPositionGuide: 527
+  zPositionOut: 0
+  xPositionOut: 526
+  zPositionIn: 0
+  xPositionIn: 530
+--- !u!65 &1382866084
+BoxCollider:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382866081}
+  m_Material: {fileID: 0}
+  m_IncludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_ExcludeLayers:
+    serializedVersion: 2
+    m_Bits: 0
+  m_LayerOverridePriority: 0
+  m_IsTrigger: 0
+  m_ProvidesContacts: 1
+  m_Enabled: 1
+  serializedVersion: 3
+  m_Size: {x: 1, y: 1, z: 1}
+  m_Center: {x: 0, y: 0, z: 0}
+--- !u!23 &1382866085
+MeshRenderer:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382866081}
+  m_Enabled: 0
+  m_CastShadows: 1
+  m_ReceiveShadows: 1
+  m_DynamicOccludee: 1
+  m_StaticShadowCaster: 0
+  m_MotionVectors: 1
+  m_LightProbeUsage: 1
+  m_ReflectionProbeUsage: 1
+  m_RayTracingMode: 2
+  m_RayTraceProcedural: 0
+  m_RayTracingAccelStructBuildFlagsOverride: 0
+  m_RayTracingAccelStructBuildFlags: 1
+  m_SmallMeshCulling: 1
+  m_RenderingLayerMask: 1
+  m_RendererPriority: 0
+  m_Materials:
+  - {fileID: 2100000, guid: 73c176f402d2c2f4d929aa5da7585d17, type: 2}
+  m_StaticBatchInfo:
+    firstSubMesh: 0
+    subMeshCount: 0
+  m_StaticBatchRoot: {fileID: 0}
+  m_ProbeAnchor: {fileID: 0}
+  m_LightProbeVolumeOverride: {fileID: 0}
+  m_ScaleInLightmap: 1
+  m_ReceiveGI: 1
+  m_PreserveUVs: 0
+  m_IgnoreNormalsForChartDetection: 0
+  m_ImportantGI: 0
+  m_StitchLightmapSeams: 1
+  m_SelectedEditorRenderState: 3
+  m_MinimumChartSize: 4
+  m_AutoUVMaxDistance: 0.5
+  m_AutoUVMaxAngle: 89
+  m_LightmapParameters: {fileID: 0}
+  m_SortingLayerID: 0
+  m_SortingLayer: 0
+  m_SortingOrder: 0
+  m_AdditionalVertexStreams: {fileID: 0}
+--- !u!33 &1382866086
+MeshFilter:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1382866081}
+  m_Mesh: {fileID: 10202, guid: 0000000000000000e000000000000000, type: 0}
 --- !u!43 &1395214655
 Mesh:
   m_ObjectHideFlags: 0
@@ -20912,9 +23846,12 @@ PrefabInstance:
     - {fileID: 1875161217338959213, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects:
-    - targetCorrespondingSourceObject: {fileID: 1875161217831392945, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
-      insertIndex: -1
+    - targetCorrespondingSourceObject: {fileID: 1876665681830261705, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
+      insertIndex: 0
       addedObject: {fileID: 359772955}
+    - targetCorrespondingSourceObject: {fileID: 1876327776277218951, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1382866082}
     m_AddedComponents:
     - targetCorrespondingSourceObject: {fileID: 1875161217831160465, guid: 2f9ac039a10be514dbfc03631d59a9c0, type: 3}
       insertIndex: -1
@@ -21973,6 +24910,51 @@ PrefabInstance:
       insertIndex: -1
       addedObject: {fileID: 1605014259}
   m_SourcePrefab: {fileID: 100100000, guid: 5712ea1686826d54aba7905c7f9bd9a7, type: 3}
+--- !u!1 &1687750430
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 1687750431}
+  - component: {fileID: 1687750432}
+  m_Layer: 0
+  m_Name: Road Objects
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &1687750431
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687750430}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: 0, y: 0, z: 0}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children:
+  - {fileID: 975630154}
+  m_Father: {fileID: 1127311381}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &1687750432
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1687750430}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1994553136, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
 --- !u!1 &1695143870
 GameObject:
   m_ObjectHideFlags: 0
@@ -22459,6 +25441,52 @@ Mesh:
   'm_MeshMetrics[0]': 1
   'm_MeshMetrics[1]': 1
   m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!28 &1726830708
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 12
+  m_Height: 12
+  m_CompleteImageSize: 760
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 4
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 760
+  _typelessdata: 0000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc0000000000000000000000000000000000000000ffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffccffffffcc0000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc00000000000000000000000000000000000000000000000000000000000000000000000000000000ffffffccffffffcc000000000000000000000000000000000000000000000000000000007f7f7f667f7f7f66000000000000000000000000000000007f7f7f667f7f7f6600000000000000007f7f7f667f7f7f66bfbfbf99bfbfbf997f7f7f667f7f7f667f7f7f667f7f7f66bfbfbf99bfbfbf997f7f7f667f7f7f6600000000000000007f7f7f667f7f7f66000000000000000000000000000000007f7f7f667f7f7f660000000000000000000000007f7f7f66000000007f7f7f66bfbfbf997f7f7f66000000007f7f7f6600000000bfbfbf99
   m_StreamData:
     serializedVersion: 2
     offset: 0
@@ -23485,6 +26513,105 @@ Mesh:
     offset: 0
     size: 0
     path: 
+--- !u!114 &1846441144
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: -1475867795, guid: f56d46228aee4734f9114056c53bb57e, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  OSMNodeID: 0
+  activeSplineNode: 1
+  leftIndent: 3.6621094
+  leftIndentAlignment: 0
+  rightIndent: 3.6621094
+  rightIndentAlignment: 0
+  leftSurrounding: 2
+  rightSurrounding: 2
+  leftSurroundingAdjusted: 0
+  rightSurroundingAdjusted: 0
+  radius: 0
+  bridgeObject: 0
+  bridgeStartLevelDistance: 0
+  bridgeEndLevelDistance: 0
+  rotation: 0
+  position: {x: 600.2057, y: 18.345715, z: 642.59375}
+  oldPosition: {x: 595.35864, y: 17.996338, z: 638.4602}
+  positionTmp: {x: 0, y: 0, z: 0}
+  controlType: 0
+  controlTypeTmp: 0
+  rotations: 0
+  circularRadius: 1
+  circularAngle: 90
+  circularSegments: 10
+  splineStrength: 0.5
+  direction: {x: -0.69788164, y: 0.0047717914, z: 0.7161973}
+  direction1: {x: -0.69788957, y: 0, z: 0.7162054}
+  rl: {x: 595.9085, y: 18.345713, z: 638.4065}
+  rr: {x: 604.50287, y: 18.345713, z: 646.781}
+  followTerrainContours: 0
+  startSplinePoint: 0
+  startDistance: 0
+  startUVY: 0
+  totalDistance: 37.35053
+  totalDistanceString: 37.36 m
+  slopeAngle: 0
+  angleString: 0
+  gradeString: 0
+  rotationCenter: 0.5
+  soData: []
+  controllerType: 0
+  randomYPosition: 0
+  randomMinYPosition: 0
+  randomMaxYPosition: 0
+  minRandomYPositionDistance: 0
+  maxRandomYPositionDistance: 0
+  randomMinRotation: 0
+  randomMaxRotation: 0
+  minRandomRotationDistance: 0
+  maxRandomRotationDistance: 0
+  prevLeftIndent: 0
+  prevRightIndent: 0
+  prevLeftSurrounding: 0
+  prevRightSurrounding: 0
+  prevControlType: 0
+  snappedMarker: 0
+  attachExit: 0
+  exitType: 0
+  exitGeometryType: 0
+  startExitInt: 0
+  endExitInt: 0
+  startExitOffset: 0
+  extrusionDistance: 10
+  extrusionType: 0
+  fixedDistance: 10
+  connectionAngle: 10
+  connectionRadius: 5
+  exitMaterial: {fileID: 0}
+  connectionMaterial: {fileID: 0}
+  exitRoadType: 0
+  connectionRoadType: 0
+  exitInnerVertices: []
+  customColor: {r: 0, g: 0, b: 0, a: 0}
+  roadMarkerWidth: 0
+  roadShape:
+  - {x: 5, y: 0}
+  - {x: -5, y: 0}
+  roadShapeVecsGlobal:
+  - {x: 596.6247, y: 18.345713, z: 639.1044}
+  - {x: 603.7867, y: 18.345713, z: 646.0831}
+  roadShapeDistanceMin: 0
+  roadShapeDistanceMax: 1
+  perpDir: {x: -0.7161973, y: 0, z: -0.69788164}
+  perpDirRotated: {x: -0.71620893, y: 0, z: -0.6978859}
+  markerStartUVY: 0
+  customPoints: []
+  handleObject: {fileID: 0}
 --- !u!43 &1869483574
 Mesh:
   m_ObjectHideFlags: 0
@@ -30503,6 +33630,217 @@ MeshCollider:
   m_Convex: 0
   m_CookingOptions: 30
   m_Mesh: {fileID: 1869483574}
+--- !u!28 &1910859036
+Texture2D:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 
+  m_ImageContentsHash:
+    serializedVersion: 2
+    Hash: 00000000000000000000000000000000
+  m_IsAlphaChannelOptional: 0
+  serializedVersion: 3
+  m_Width: 2
+  m_Height: 2
+  m_CompleteImageSize: 20
+  m_MipsStripped: 0
+  m_TextureFormat: 4
+  m_MipCount: 2
+  m_IsReadable: 1
+  m_IsPreProcessed: 0
+  m_IgnoreMipmapLimit: 1
+  m_MipmapLimitGroupName: 
+  m_StreamingMipmaps: 0
+  m_StreamingMipmapsPriority: 0
+  m_VTOnly: 0
+  m_AlphaIsTransparency: 0
+  m_ImageCount: 1
+  m_TextureDimension: 2
+  m_TextureSettings:
+    serializedVersion: 2
+    m_FilterMode: 1
+    m_Aniso: 1
+    m_MipBias: 0
+    m_WrapU: 0
+    m_WrapV: 0
+    m_WrapW: 0
+  m_LightmapFormat: 0
+  m_ColorSpace: 1
+  m_PlatformBlob: 
+  image data: 20
+  _typelessdata: 4d4d4dff4d4d4dff4d4d4dff4d4d4dff4d4d4dff
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
+--- !u!43 &1923054063
+Mesh:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: ER Road Mesh
+  serializedVersion: 11
+  m_SubMeshes:
+  - serializedVersion: 2
+    firstByte: 0
+    indexCount: 102
+    topology: 0
+    baseVertex: 0
+    firstVertex: 0
+    vertexCount: 36
+    localAABB:
+      m_Center: {x: 587.1726, y: 18.434841, z: 655.969}
+      m_Extent: {x: 16.614044, y: 0.08912754, z: 16.864655}
+  m_Shapes:
+    vertices: []
+    shapes: []
+    channels: []
+    fullWeights: []
+  m_BindPose: []
+  m_BoneNameHashes: 
+  m_RootBoneNameHash: 0
+  m_BonesAABB: []
+  m_VariableBoneCountWeights:
+    m_Data: 
+  m_MeshCompression: 0
+  m_IsReadable: 1
+  m_KeepVertices: 1
+  m_KeepIndices: 1
+  m_IndexFormat: 0
+  m_IndexBuffer: 00000300010002000300000002000500030004000500020004000700050006000700040006000900070008000900060008000b0009000a000b0008000a000d000b000c000d000a000c000f000d000e000f000c000e0011000f00100011000e0010001300110012001300100012001500130014001500120014001700150016001700140016001900170018001900160018001b0019001a001b0018001a001d001b001c001d001a001c001f001d001e001f001c001e0021001f00200021001e00200023002100220023002000
+  m_VertexData:
+    serializedVersion: 3
+    m_VertexCount: 36
+    m_Channels:
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 12
+      format: 0
+      dimension: 3
+    - stream: 0
+      offset: 24
+      format: 0
+      dimension: 4
+    - stream: 0
+      offset: 40
+      format: 0
+      dimension: 4
+    - stream: 0
+      offset: 56
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 64
+      format: 0
+      dimension: 2
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    - stream: 0
+      offset: 0
+      format: 0
+      dimension: 0
+    m_DataSize: 2592
+    _typelessdata: fb27154405c49241aec61f445d495a3b40ff7f3f870460bb7859373f94eefaaea7a8323f000080bf00000000000000000000000000000000000000000000000065bc183f589c233f59f2164405c49241528521445d495a3b40ff7f3f870460bb7859373f95eefaaea7a8323f000080bf000000000000000000000000000000000000803f00000000c4911a3fb465253f93c81444e6d89241972820443e4a5a3b41ff7f3f6e0560bb7859373f8fd6d9aea7a8323f000080bf0000000000000000000000000000000000000000d7f7cc3eb35a183f9b00243ff1921644e6d892413be72144cd495a3b41ff7f3ffa0460bb7859373fc5b1e5aea7a8323f000080bf000000000000000000000000000000000000803fd7f7cc3e11301a3ff7c9253f55681444f6ed92415c8b2044d54c5a3b41ff7f3f180860bb7859373f87aa2f2fa7a8323f000080bf0000000000000000000000000000000000000000ecdd4d3f26f8173fbe65243fb3321644f6ed9241004a2244bf4b5a3b41ff7f3ffb0660bb7859373ff810652fa7a8323f000080bf000000000000000000000000000000000000803fecdd4d3f84cd193f1b2f263fe6091444a102934146ec2044ec455a3b42ff7f3ffe0060bb7859373f4e638cafa7a8323f000080bf000000000000000000000000000000000000000054a7993f7397173ffcc8243f44d41544a1029341eaaa2244ef495a3b42ff7f3f1c0560bb7859373f1a2a89afa7a8323f000080bf000000000000000000000000000000000000803f54a7993fd16c193f5892263f8dab134446179341194d214417435a3b40ff7f3fc4fd5fbb4c59373f40339231d4a8323f000080bf0000000000000000000000000000000000000000c453cc3fd636173f222c253feb75154446179341bd0b234404425a3b41ff7f3ffdfc5fbb7859373fc43962aea7a8323f000080bf000000000000000000000000000000000000803fc453cc3f340c193f7ef5263f07511344152b9341ffa92144d34a5a3b41ff7f3fb30560bb6b59373f757212b2b4a8323f000080bf000000000000000000000000000000000000000093f2fc3f24da163f438b253f651b1544152b9341a56823440a485a3b41ff7f3f7f0260bb3d59373fc29c8eb1e3a8323f000080bf000000000000000000000000000000000000803f93f2fc3f82af183fa154273f56f21244ce3f93412b0b22446b3f5a3b41ff7f3f4efc5fbb615a373f0afb58b2b8a7323f000080bf0000000000000000000000000000000000000000b3e617402d79163fc4ee253fb6bc1444ce3f9341cfc923443d485a3b41ff7f3fb30360bb8659373f20b2083299a8323f000080bf000000000000000000000000000000000000803fb3e617408d4e183f20b8273f9f9012442f559341766f2244284c5a3b42ff7f3f080a60bb5d5a373f7dbc8c32bca7323f000080bf0000000000000000000000000000000000000000762432401e15163f7755263f015b14442f559341162e2444fb415a3b42ff7f3fedff5fbb8a5a373f6f954c328ea7323f000080bf000000000000000000000000000000000000803f7624324080ea173fcf1e283f012d1244fe6a9341b3d52244214f5a3b42ff7f3fc90960bb2159373f9a7c093200a9323f000080bf0000000000000000000000000000000000000000b1e54c401caf153f28be263f5ff71344fe6a93415794244455515a3b42ff7f3f070e60bb255a373f791687b2f5a7323f000080bf000000000000000000000000000000000000803fb1e54c407a84173f8487283f95c81144f8809341c13c2344e8435a3b40ff7f3f47fd5fbbd958373fe8c382b14aa9323f000080bf0000000000000000000000000000000000000000a9dd67404748153faf27273ff1921344f880934167fb244438465a3b42ff7f3ffcff5fbb0559373f3c0708b21da9323f000080bf000000000000000000000000000000000000803fa9dd6740a31d173f0df1283f7a641144df9693417ba32344f7475a3b42ff7f3f130360bb9459373f16d251b28aa8323f000080bf0000000000000000000000000000000000000000ae5f8140c5e1143fe090273fd82e1344df96934121622544a4455a3b41ff7f3f61ff5fbbe658373f896088313ca9323f000080bf000000000000000000000000000000000000803fae5f814023b7163f3e5a293fd301114476ac9341ba08244427425a3b42ff7f3f1dff5fbb425a373fb37d0d2fd7a7323f000080bf0000000000000000000000000000000000000000a29e8e40bf7c143f8df8273f33cc124476ac93415cc7254410485a3b41ff7f3f2c0460bbbd59373fbb4c553260a8323f000080bf000000000000000000000000000000000000803fa29e8e402052163fe7c1293fbfa110447cc19341566b2444e7425a3b40ff7f3f94fe5fbb9659373ffa888a3288a8323f000080bf000000000000000000000000000000000000000063859b405d1a143f875d283f1f6c12447cc19341f82926440a3f5a3b40ff7f3febfb5fbb425a373f4a2f052fd7a7323f000080bf000000000000000000000000000000000000803f63859b40bdef153fe1262a3f5b451044b4d5934126ca2444c0435a3b42ff7f3f75fd5fbb0759373f0ebc14b21ba9323f000080bf00000000000000000000000000000000000000006feda740c2bb133f9ebe283fb70f1244b4d59341cc8826445e445a3b41ff7f3fb8fe5fbb5a59373f03a789b2c6a8323f000080bf000000000000000000000000000000000000803f6feda7401e91153ffc872a3f60e40f44ecea9341ac2d2544f1435a3b41ff7f3ff6fe5fbb7859373ff72861afa7a8323f000080bf0000000000000000000000000000000000000000ddf2b4407358133f8724293fbeae1144ecea934150ec26449d425a3b41ff7f3fedfc5fbb1d59373f27ec173204a9323f000080bf000000000000000000000000000000000000803fddf2b440d12d153fe3ed2a3fe08a0f4482fe934186892544c6465a3b42ff7f3fdf0160bb7859373f5cf352aea7a8323f000080bf000000000000000000000000000000000000000060f7c040cdfc123f9682293f3e55114482fe93412a48274407475a3b41ff7f3f220260bb7859373fb599a1aaa7a8323f000080bf000000000000000000000000000000000000803f60f7c0402bd2143ff24b2b3f802b0f446113944167eb2544f8475a3b42ff7f3f750360bba859373ff2969ab176a8323f000080bf0000000000000000000000000000000000000000cec5cd40239b123fd0e6293fdef51044611394410baa2744c2475a3b41ff7f3fe30260bb7859373fbe79422fa7a8323f000080bf000000000000000000000000000000000000803fcec5cd408170143f2cb02b3fc0a30e4416319441b776264472475a3b42ff7f3f8b0360bbdc59373ff1ea2c2f40a8323f000080bf00000000000000000000000000000000000000000000e0402110123f78752a3f206e1044163194415b35284479485a3b41ff7f3f1b0460bb8b59373f49855a3294a8323f000080bf000000000000000000000000000000000000803f0000e04081e5133fd43e2c3f
+  m_CompressedMesh:
+    m_Vertices:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UV:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Normals:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Tangents:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Weights:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_NormalSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_TangentSigns:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_FloatColors:
+      m_NumItems: 0
+      m_Range: 0
+      m_Start: 0
+      m_Data: 
+      m_BitSize: 0
+    m_BoneIndices:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_Triangles:
+      m_NumItems: 0
+      m_Data: 
+      m_BitSize: 0
+    m_UVInfo: 0
+  m_LocalAABB:
+    m_Center: {x: 587.1726, y: 18.434841, z: 655.969}
+    m_Extent: {x: 16.614044, y: 0.08912754, z: 16.864655}
+  m_MeshUsageFlags: 0
+  m_CookingOptions: 30
+  m_BakedConvexCollisionMesh: 
+  m_BakedTriangleCollisionMesh: 
+  'm_MeshMetrics[0]': 1
+  'm_MeshMetrics[1]': 1
+  m_MeshOptimizationFlags: 1
+  m_StreamData:
+    serializedVersion: 2
+    offset: 0
+    size: 0
+    path: 
 --- !u!1 &1924888594
 GameObject:
   m_ObjectHideFlags: 0
@@ -33186,7 +36524,7 @@ Transform:
   m_GameObject: {fileID: 1773623912227229}
   serializedVersion: 2
   m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
-  m_LocalPosition: {x: 530.57, y: 18, z: 732.16}
+  m_LocalPosition: {x: 530.725, y: 18, z: 722.22}
   m_LocalScale: {x: 1, y: 1, z: 1}
   m_ConstrainProportionsScale: 0
   m_Children:
@@ -34460,7 +37798,7 @@ PrefabInstance:
       objectReference: {fileID: 0}
     - target: {fileID: 7843034968766681629, guid: 612c93b5086874d418ec7b3e383620d2, type: 3}
       propertyPath: m_LocalPosition.x
-      value: -0.12
+      value: 0.078
       objectReference: {fileID: 0}
     - target: {fileID: 7843034968766681629, guid: 612c93b5086874d418ec7b3e383620d2, type: 3}
       propertyPath: m_LocalPosition.y
@@ -34540,3 +37878,4 @@ SceneRoots:
   - {fileID: 1661762201}
   - {fileID: 1049552903}
   - {fileID: 341637775}
+  - {fileID: 1127311381}
