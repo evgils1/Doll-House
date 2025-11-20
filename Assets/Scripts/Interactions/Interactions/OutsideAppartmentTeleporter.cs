@@ -17,6 +17,7 @@ public class OutsideApartmentTeleporter : MonoBehaviour, IInteractable
 
     public bool CanInteract()
     {
+        Debug.Log("Can interact");
         return true;
     }
 

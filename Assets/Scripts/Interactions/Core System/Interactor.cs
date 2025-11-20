@@ -23,13 +23,14 @@ public class Interactor : MonoBehaviour
     }
     private bool DoInteractionTest( out IInteractable interactable)
     {
+
         interactable = null;
 
         Ray ray = new Ray(transform.position + _raycastOffset, transform.forward);
 
         if(Physics.Raycast(ray, out RaycastHit hitInfo, _castDisance)) //if something is hit with ray, then stored
         {
-            interactable = hitInfo.collider.GetComponent<IInteractable>();
+            interactable = hitInfo.collider.GetComponent<IInteractable>(); 
 
             if (interactable != null)
             {
@@ -39,4 +40,5 @@ public class Interactor : MonoBehaviour
 
             return false;
     }
+  
 }
