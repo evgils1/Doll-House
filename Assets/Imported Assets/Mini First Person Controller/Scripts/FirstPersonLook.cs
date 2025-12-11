@@ -29,7 +29,7 @@ public class FirstPersonLook : MonoBehaviour
     void Update()
     {
 
-        if (Input.GetKeyDown(KeyCode.Escape))
+        if (Input.GetKeyDown(KeyCode.Escape) || Input.GetKeyDown(KeyCode.Q))
         {
             gameObject.GetComponentInParent<FirstPersonMovement>().enabled = false;
             Cursor.visible = true;
@@ -42,7 +42,7 @@ public class FirstPersonLook : MonoBehaviour
     }
     public void CameraPosition()
     {
-        isGamePaused = PauseMenu.isGamePaused;
+        isGamePaused = GameMenus.isGamePaused;
         if (!isGamePaused)
         {
             // Get smooth velocity.
