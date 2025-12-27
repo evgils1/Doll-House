@@ -7,7 +7,7 @@ public class MainMenu : MonoBehaviour
 { 
     public void PlayGame()
     {
-        SceneManager.LoadScene("Main"); // Opens Game Scene
+        SceneManager.LoadScene("Family One"); // Opens Game Scene
     }
 
     public void QuitGame()

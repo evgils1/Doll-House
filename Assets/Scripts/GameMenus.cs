@@ -17,20 +17,6 @@ public class GameMenus : MonoBehaviour
     [SerializeField]
     private GameObject background;
 
-    [Header("Quest Log")]
-    [SerializeField] 
-    private GameObject questTitle;
-    [SerializeField] 
-    private GameObject questBackground;
-    [SerializeField]
-    private GameObject closeButton;
-
-    [Header("Game UI")]
-    [SerializeField]
-    private GameObject crosshair;
-    [SerializeField]
-    private GameObject hotbar;
-
     public static bool isGamePaused;
 
     // Start is called once before the first execution of Update after the MonoBehaviour is created
@@ -44,10 +30,6 @@ public class GameMenus : MonoBehaviour
         title.SetActive(false);
         background.SetActive(false);
 
-        //quest log elements
-        questTitle.SetActive(false);
-        questBackground.SetActive(false);
-        closeButton.SetActive(false);
     }
     private void Update()
     {
@@ -63,11 +45,7 @@ public class GameMenus : MonoBehaviour
             }
             
         }
-        
-        if(Input.GetKeyDown(KeyCode.Q))
-        {
-            QuestLogLoad();
-        }
+
         
     }
     public void TriggerPause()
@@ -80,8 +58,6 @@ public class GameMenus : MonoBehaviour
         title.SetActive(true);
         background.SetActive(true);
 
-        //disable game UI
-        crosshair.SetActive(false);
 
 
     }
@@ -95,7 +71,7 @@ public class GameMenus : MonoBehaviour
         isGamePaused = false;
         background.SetActive(false);
 
-        crosshair.SetActive(true);
+
 
 
     }
@@ -111,29 +87,4 @@ public class GameMenus : MonoBehaviour
         return isGamePaused;
     }
         
-    
-    public void QuestLogLoad()
-    {
-        Debug.Log("Open Quest");
-        questTitle.SetActive(true);
-        questBackground.SetActive(true);
-        closeButton.SetActive(true);
-
-        crosshair.SetActive(false);
-        hotbar.SetActive(false);
-        isGamePaused = true;
-
-    }
-
-    public void CloseQuest()
-    {
-        Debug.Log("Close Quest");
-        questTitle.SetActive(false);
-        questBackground.SetActive(false);
-        closeButton.SetActive(false);
-
-        crosshair.SetActive(true);
-        hotbar.SetActive(true);
-        isGamePaused = false;
-    }
 }

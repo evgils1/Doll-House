@@ -10,12 +10,13 @@ public class Interactor : MonoBehaviour
 
     private void Update()
     {
-        if (Input.GetKeyDown(KeyCode.E))
+        if (Input.GetKeyDown(KeyCode.Mouse0))
         {
             if (DoInteractionTest(out IInteractable interactable))
             {
                 if (interactable.CanInteract())
                 {
+                    Debug.Log("Interacting with " + interactable.ToString());
                     interactable.Interact(this);        //if the object is interactable it will interact once E key is pressed
                 }
             }
