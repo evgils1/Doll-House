@@ -16,6 +16,12 @@ public class GameMenus : MonoBehaviour
     private GameObject title;
     [SerializeField]
     private GameObject background;
+    [SerializeField]
+    private GameObject buttonBackground1;
+    [SerializeField]
+    private GameObject buttonBackground2;
+    [SerializeField]
+    private GameObject buttonBackground3;
 
     public static bool isGamePaused;
 
@@ -29,6 +35,9 @@ public class GameMenus : MonoBehaviour
         menuButton.SetActive(false);
         title.SetActive(false);
         background.SetActive(false);
+        buttonBackground1.SetActive(false);
+        buttonBackground2.SetActive(false);
+        buttonBackground3.SetActive(false);
 
     }
     private void Update()
@@ -57,6 +66,9 @@ public class GameMenus : MonoBehaviour
         menuButton.SetActive(true);
         title.SetActive(true);
         background.SetActive(true);
+        buttonBackground1.SetActive(true);
+        buttonBackground2.SetActive(true);
+        buttonBackground3.SetActive(true);
 
 
 
@@ -70,10 +82,9 @@ public class GameMenus : MonoBehaviour
         title.SetActive(false);
         isGamePaused = false;
         background.SetActive(false);
-
-
-
-
+        buttonBackground1.SetActive(false);
+        buttonBackground2.SetActive(false);
+        buttonBackground3.SetActive(false);
     }
 
     public void MainMenu()
