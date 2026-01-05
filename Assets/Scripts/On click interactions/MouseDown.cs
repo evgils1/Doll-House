@@ -8,9 +8,7 @@ public class MouseDown : MonoBehaviour
     [SerializeField]
     private GameObject groundInteractions;
     [SerializeField]
-    RectTransform canvas;
-    [SerializeField]
-    private Camera uiCamera;
+    Canvas canvas;
 
     private void Start()
     {
@@ -18,8 +16,14 @@ public class MouseDown : MonoBehaviour
     }
     private void OnMouseDown()
     {
-        Vector2 anchoredPos;
-        RectTransformUtility.ScreenPointToLocalPointInRectangle(canvas, Input.mousePosition, uiCamera, out anchoredPos);
-        groundInteractions.anchoredPosition = anchoredPos;
+        Vector3 MousePos = Input.mousePosition;
+        Debug.Log(canvas.scaleFactor + "Mouse Pos " + MousePos);
+        Vector2 startPos = MousePos * canvas.scaleFactor;
+        Vector3 canvasPosition = new Vector3(startPos.x, startPos.y, 0f);
+        Debug.Log("Mouse Down on " + gameObject.name + ", spawning at " + canvasPosition);
+        GameObject buttons = Instantiate(groundInteractions, canvasPosition, Quaternion.identity);
+        buttons.transform.SetParent(GameObject.Find("Canvas").transform, true);
+
+
     }
 }

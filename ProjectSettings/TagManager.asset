@@ -4,8 +4,9 @@
 TagManager:
   serializedVersion: 3
   tags:
-  - Z Teleporter
-  - X Teleporter
+  - Char0
+  - Child
+  - Adult
   layers:
   - Default
   - TransparentFX
