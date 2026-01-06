@@ -5,25 +5,36 @@ using UnityEngine.ProBuilder.Shapes;
 public class MouseDown : MonoBehaviour
 {
     private Renderer _renderer;
-    [SerializeField]
-    private GameObject groundInteractions;
-    [SerializeField]
-    Canvas canvas;
+    [SerializeField] private GameObject groundInteractions;
+    [HideInInspector] public GameObject buttons;
+    [HideInInspector] public Vector3 mousePos;
+    [SerializeField] Canvas canvas;
+    [HideInInspector] public bool interactionTriggered = false;
+    [HideInInspector] public Vector3 objectPosition;
 
-    private void Start()
+    public void Start()
     {
+        objectPosition = transform.position;
         _renderer = GetComponent<Renderer>();
     }
-    private void OnMouseDown()
-    {
-        Vector3 MousePos = Input.mousePosition;
-        Debug.Log(canvas.scaleFactor + "Mouse Pos " + MousePos);
-        Vector2 startPos = MousePos * canvas.scaleFactor;
-        Vector3 canvasPosition = new Vector3(startPos.x, startPos.y, 0f);
-        Debug.Log("Mouse Down on " + gameObject.name + ", spawning at " + canvasPosition);
-        GameObject buttons = Instantiate(groundInteractions, canvasPosition, Quaternion.identity);
-        buttons.transform.SetParent(GameObject.Find("Canvas").transform, true);
 
+    public void OnMouseDown()
+    {
+       Debug.Log(interactionTriggered);
+        if (!interactionTriggered)
+        {
+            mousePos = Input.mousePosition;
+            Debug.Log(canvas.scaleFactor + "Mouse Pos " + mousePos);
+            Vector2 startPos = mousePos;
+            Vector3 canvasPosition = new Vector3(startPos.x, startPos.y, 0f);
+            Debug.Log("Mouse Down on " + gameObject.name + ", spawning at " + canvasPosition);
+            GameObject buttons = Instantiate(groundInteractions, canvasPosition, Quaternion.identity);
+            buttons.transform.SetParent(GameObject.Find("Canvas").transform, true);
+            interactionTriggered = true; //stop multiple interaction buttons spawning at once
+           
+        }
 
     }
+
+   
 }

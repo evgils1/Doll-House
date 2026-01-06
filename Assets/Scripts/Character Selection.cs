@@ -20,7 +20,7 @@ public class CharacterSelection : MonoBehaviour
         }
         currentCharacter = 0;
         characterGems[currentCharacter].SetActive(true);
-        Debug.Log("Character Selection Initialized");
+        Debug.Log("Current character " + characters[currentCharacter].name);
     }
     public void SelectCharacter()
     {
