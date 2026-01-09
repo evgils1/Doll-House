@@ -1,7 +1,7 @@
 using Unity.VisualScripting;
 using UnityEngine;
 
-public class CharacterManager : MonoBehaviour
+public class CharacterManager : MonoBehaviour, IDataPersistence
 {
     // Character Stats
     public float energyLevel;
@@ -89,5 +89,30 @@ public class CharacterManager : MonoBehaviour
     public float GetEnergyLevel()
     {
         return energyLevel;
+    }
+
+
+
+    //save data methods
+
+    public void LoadData(GameData data)
+    {
+        this.energyLevel = data.energyLevel;
+        this.bladderLevel = data.bladderLevel;
+        this.hungerLevel = data.hungerLevel;
+        this.funLevel = data.funLevel;
+        this.socialLevel = data.socialLevel;
+        this.hydieneLevel = data.hydieneLevel;
+
+    }
+    public void SaveData(ref GameData data)
+    {
+        data.energyLevel = this.energyLevel;
+        data.bladderLevel = this.bladderLevel;
+        data.hungerLevel = this.hungerLevel;
+        data.funLevel = this.funLevel;
+        data.socialLevel = this.socialLevel;
+        data.hydieneLevel = this.hydieneLevel;
+
     }
 }
