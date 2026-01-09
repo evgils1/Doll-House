@@ -26,7 +26,7 @@ public class CharacterManager : MonoBehaviour
     private void Awake()
     {
         // Initialize character stats
-        energyLevel = 100f;
+        energyLevel = 35f;
         bladderLevel = 50f;
         hungerLevel = 50f;
         funLevel = 25f;
@@ -49,7 +49,7 @@ public class CharacterManager : MonoBehaviour
 
     private void DecreaseEnergy(float energyUsed) //method when not sleeping -- will have to decrease the speed of decay
     {
-        energyLevel -= energyUsed * Time.deltaTime;
+        energyLevel -= energyUsed * (Time.deltaTime/energyDecayRate);
         statChanging = "Energy";
         Clamp();
     }

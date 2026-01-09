@@ -1,5 +1,8 @@
+using System;
 using Cinemachine;
+using Unity.VisualScripting;
 using UnityEngine;
+using UnityEngine.EventSystems;
 
 public class CameraSystem : MonoBehaviour
 {
@@ -9,11 +12,14 @@ public class CameraSystem : MonoBehaviour
     [SerializeField] private bool useRotationDrag = false;
     private bool dragPanning = false;
     private bool rotationDragging = false;
+    private bool movingToCharacter = false;
     private Vector2 lastMousePosition;
     private Vector3 followOffset;
     private Vector3 rotateOffset;
     private float minZoom = 5f;
     private float maxZoom = 50f;
+
+    [SerializeField] private GameObject gameController;
 
     private void Awake()
     {
@@ -32,6 +38,12 @@ public class CameraSystem : MonoBehaviour
             CameraMovementDragPan();
         }
         CameraZoom();
+
+        if(movingToCharacter = true)
+        {
+            Vector3.Lerp(transform.position, gameController.GetComponent<CharacterSelection>().characters[gameController.GetComponent<CharacterSelection>().currentCharacter].transform.position, Time.deltaTime * 5f);
+            movingToCharacter = false;
+        }
     }
 
     private void CameraMovement()
@@ -105,7 +117,7 @@ public class CameraSystem : MonoBehaviour
         {
             Vector2 mouseDelta = (Vector2)Input.mousePosition - lastMousePosition;
 
-            float panSpeed = 1f;
+            float panSpeed = 0.25f;
             inputDirection.x = mouseDelta.x * panSpeed;
             inputDirection.z = mouseDelta.y * panSpeed;
 
@@ -160,5 +172,17 @@ public class CameraSystem : MonoBehaviour
     public void ToggleEdgeScrolling()
     {
         useEdgeScrolling = !useEdgeScrolling;
+    }
+
+    public void FocusOnDoll()
+    {
+        CharacterSelection characterSelection = gameController.GetComponent<CharacterSelection>();
+        int characterButton = Int32.Parse(EventSystem.current.currentSelectedGameObject.name);
+        GameObject currentCharacter = characterSelection.characters[characterSelection.currentCharacter];
+        if (characterButton == characterSelection.currentCharacter)
+        {
+            Debug.Log("Camera focusing on character " + characterButton);
+            movingToCharacter = true;
+        }
     }
 }

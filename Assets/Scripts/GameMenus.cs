@@ -12,8 +12,10 @@ public class GameMenus : MonoBehaviour
     private GameObject settingsButton;
     [SerializeField]
     private GameObject menuButton;
-    [SerializeField]
-    private GameObject title;
+    [SerializeField] 
+    private GameObject xButton;
+    [SerializeField] 
+    private GameObject buttonBorder;
     [SerializeField]
     private GameObject background;
     [SerializeField]
@@ -33,11 +35,14 @@ public class GameMenus : MonoBehaviour
         resumeButton.SetActive(false);
         settingsButton.SetActive(false);
         menuButton.SetActive(false);
-        title.SetActive(false);
         background.SetActive(false);
         buttonBackground1.SetActive(false);
         buttonBackground2.SetActive(false);
         buttonBackground3.SetActive(false);
+        background.SetActive(false);
+        buttonBorder.SetActive(false);
+        xButton.SetActive(false);
+
 
     }
     private void Update()
@@ -64,11 +69,13 @@ public class GameMenus : MonoBehaviour
         resumeButton.SetActive(true);
         settingsButton.SetActive(true);
         menuButton.SetActive(true);
-        title.SetActive(true);
         background.SetActive(true);
         buttonBackground1.SetActive(true);
         buttonBackground2.SetActive(true);
         buttonBackground3.SetActive(true);
+        background.SetActive(true);
+        buttonBorder.SetActive(true);
+        xButton.SetActive(true);
 
 
 
@@ -76,15 +83,17 @@ public class GameMenus : MonoBehaviour
 
     public void ResumeGame()
     {
+        isGamePaused = false;
         resumeButton.SetActive(false);
         settingsButton.SetActive(false);
         menuButton.SetActive(false);
-        title.SetActive(false);
-        isGamePaused = false;
         background.SetActive(false);
         buttonBackground1.SetActive(false);
         buttonBackground2.SetActive(false);
         buttonBackground3.SetActive(false);
+        background.SetActive(false);
+        buttonBorder.SetActive(false);
+        xButton.SetActive(false);
     }
 
     public void MainMenu()

@@ -2,15 +2,19 @@ using NUnit.Framework;
 using UnityEngine;
 using UnityEngine.EventSystems;
 using System;
+using UnityEngine.UI;
 
 
 public class CharacterSelection : MonoBehaviour
 {
     public int currentCharacter;
+    public int previousCharacter;
     public GameObject[] characters;
     public GameObject[] characterGems;
+    public GameObject[] characterButtons;
 
-
+    Color selected = new Color32(201, 138, 231, 255);
+    Color defaultC = new Color32(242, 115, 134, 255);
     void Start()
     {
         //disable all gems at start
@@ -21,23 +25,19 @@ public class CharacterSelection : MonoBehaviour
         currentCharacter = 0;
         characterGems[currentCharacter].SetActive(true);
         Debug.Log("Current character " + characters[currentCharacter].name);
+
+        characterButtons[currentCharacter].GetComponent<Image>().color = selected;
     }
     public void SelectCharacter()
     {
-        Debug.Log("Character Selected: " + currentCharacter);
-        if (currentCharacter <= 3)
-       {
+        previousCharacter = currentCharacter;
+        characterGems[currentCharacter].SetActive(false);
+        characterButtons[previousCharacter].GetComponent<Image>().color = defaultC;
 
-            characterGems[currentCharacter].SetActive(false);
-            currentCharacter = Int32.Parse(EventSystem.current.currentSelectedGameObject.name);
-            Debug.Log("Character changed to: " + currentCharacter);
-            //enable new gem
-            characterGems[currentCharacter].SetActive(true);
-            
-        }
-       else
-       {
-            currentCharacter = 0;
-        }
+        currentCharacter = Int32.Parse(EventSystem.current.currentSelectedGameObject.name);
+
+        //enable new gem
+        characterGems[currentCharacter].SetActive(true);
+        characterButtons[currentCharacter].GetComponent<Image>().color = selected;
     }
 }
