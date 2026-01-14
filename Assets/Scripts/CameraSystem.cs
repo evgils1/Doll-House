@@ -39,7 +39,7 @@ public class CameraSystem : MonoBehaviour
         }
         CameraZoom();
 
-        if(movingToCharacter = true)
+        if(movingToCharacter == true)
         {
             Vector3.Lerp(transform.position, gameController.GetComponent<CharacterSelection>().characters[gameController.GetComponent<CharacterSelection>().currentCharacter].transform.position, Time.deltaTime * 5f);
             movingToCharacter = false;

@@ -10,7 +10,7 @@ public class GameData
     public float hungerLevel;
     public float funLevel;
     public float socialLevel;
-    public float hydieneLevel;
+    public float hygieneLevel;
 
     //log current character
 

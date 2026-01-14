@@ -1,118 +1,139 @@
 using Unity.VisualScripting;
 using UnityEngine;
+using System.Collections.Generic;
+using System.Linq;
+using UnityEngine.Rendering;
+using System.Dynamic;
 
 public class CharacterManager : MonoBehaviour, IDataPersistence
 {
-    // Character Stats
-    public float energyLevel;
-    public float bladderLevel;
-    public float hungerLevel;
-    public float funLevel;
-    public float socialLevel;
-    public float hydieneLevel;
+    public NeedsData needsData;
 
-    //stat boundaries
-    private float min = 0;
+    CharacterSelection characterSelector;
+    GameObject currentCharacter;
+    [SerializeField] GameObject gameController;
+
     public float max;
-
-    //keep track of stat being changed
+    public float min;
     private string statChanging;
 
     //Keep track of stat decay
-    private float energyDecayRate = 20;
+    private float energyDecayRate = 200;
     private float bladderDecayRate = 5;
     private float hungerDecayRate = 10;
+    private float funDecayRate = 15;
+    private float socialDecayRate = 15;
+    private float hygieneDecayRate = 8;
 
-    private void Awake()
+    private void Start()
     {
-        // Initialize character stats
-        energyLevel = 35f;
-        bladderLevel = 50f;
-        hungerLevel = 50f;
-        funLevel = 25f;
-        socialLevel = 50f;
-        hydieneLevel = 100f;
         max = 100f;
-        Debug.Log("Character Manager Initialized with full stats.");
+        min = 0f;
+        characterSelector = gameController.GetComponent<CharacterSelection>();
+        currentCharacter = characterSelector.characters[characterSelector.currentCharacter];
+        int charLength = characterSelector.characters.Length;
+        for (int i = 0; charLength > i; i++)
+        {
+            ScriptableObject charInfo = ScriptableObject.CreateInstance<NeedsData>();
+            
+            
+        }
     }
 
     private void Update()
     {
+        Debug.Log(needsData.energy);
         CalculateNeeds();
+
     }
 
     private void CalculateNeeds()
     {
-        DecreaseEnergy(energyDecayRate); //decrease energy over time
-        DecreaseBladder(bladderDecayRate); //increase bladder over time
+        for (int i = 0; i < characterSelector.characters.Length; i++)
+        {
+            DecreaseEnergy(energyDecayRate);
+            DecreaseBladder(bladderDecayRate);
+            DecreaseFun(funDecayRate);
+            DecreaseHunger(hungerDecayRate);
+            DecreaseHygiene(hygieneDecayRate);
+            DecreaseSocial(socialDecayRate);
+           // Debug.Log(needsData.energy);
+        }
+
     }
 
-    private void DecreaseEnergy(float energyUsed) //method when not sleeping -- will have to decrease the speed of decay
+    //All Need decay methods
+    private void DecreaseEnergy(float energyDecayRate)
     {
-        energyLevel -= energyUsed * (Time.deltaTime/energyDecayRate);
+        needsData.energy -= energyDecayRate * (Time.deltaTime / energyDecayRate);
         statChanging = "Energy";
+        Clamp(); //ensure it doesn't go below 0
+
+        //FUTURE: Add consquence logic for >5
+    }
+    private void DecreaseHunger(float hungerDecayRate)
+    {
+        needsData.hunger -= hungerDecayRate * (Time.deltaTime / hungerDecayRate);
+        statChanging = "Hunger";
         Clamp();
     }
-    private void IncreaseEnergy(float energyGained) //method when sleeping
+    private void DecreaseBladder(float bladderDecayRate)
     {
-        energyLevel += energyGained * (Time.deltaTime/energyDecayRate);
-        statChanging = "Energy";
-        Clamp();
-    }
-    private void IncreaseBladder(float bladderPercentage) //method when using the toilet
-    { 
-        bladderLevel += bladderPercentage * Time.deltaTime;
+        needsData.bladder -= bladderDecayRate * (Time.deltaTime / bladderDecayRate);
         statChanging = "Bladder";
         Clamp();
     }
-
-    private void DecreaseBladder(float bladderPercentage) //method when bladder is filling up
+    private void DecreaseHygiene(float hygieneDecayRate)
     {
-        bladderLevel -= bladderPercentage * (Time.deltaTime/bladderDecayRate);
-        statChanging = "Bladder";
+        needsData.hygiene -= hygieneDecayRate * (Time.deltaTime / hygieneDecayRate);
+        statChanging = "Hygiene";
         Clamp();
     }
-
+    private void DecreaseSocial(float socialDecayRate)
+    {
+        needsData.social -= socialDecayRate * (Time.deltaTime / socialDecayRate);
+        statChanging = "Social";
+        Clamp();
+    }
+    private void DecreaseFun(float fundecayRate)
+    {
+        needsData.fun -= fundecayRate * (Time.deltaTime / fundecayRate);
+        statChanging = "Fun";
+        Clamp();
+    }
     private void Clamp()
     {
-        if( statChanging == "Energy")
+        if (statChanging == "Energy")
         {
-            energyLevel = Mathf.Clamp(energyLevel, min, max);
-            
+            needsData.energy = Mathf.Clamp(needsData.energy, min, max);
         }
-        else if( statChanging == "Bladder")
+        else if (statChanging == "Hunger")
         {
-            bladderLevel = Mathf.Clamp(bladderLevel, min, max);
+            needsData.hunger = Mathf.Clamp(needsData.hunger, min, max);
         }
+        else if (statChanging == "Bladder")
+        {
+            needsData.bladder = Mathf.Clamp(needsData.bladder, min, max); 
+        }
+        else if (statChanging == "Hygiene")
+        {
+            needsData.hygiene = Mathf.Clamp(needsData.hygiene, min, max);
+        }
+        else if (statChanging == "Social")
+        {
+            needsData.social = Mathf.Clamp(needsData.social, min, max);
+        }
+        else if(statChanging == "Fun")
+        {
+            needsData.fun = Mathf.Clamp(needsData.fun, min, max);
+        }
+        return;
     }
-
-    public float GetEnergyLevel()
-    {
-        return energyLevel;
-    }
-
-
-
     //save data methods
-
     public void LoadData(GameData data)
     {
-        this.energyLevel = data.energyLevel;
-        this.bladderLevel = data.bladderLevel;
-        this.hungerLevel = data.hungerLevel;
-        this.funLevel = data.funLevel;
-        this.socialLevel = data.socialLevel;
-        this.hydieneLevel = data.hydieneLevel;
-
     }
     public void SaveData(ref GameData data)
     {
-        data.energyLevel = this.energyLevel;
-        data.bladderLevel = this.bladderLevel;
-        data.hungerLevel = this.hungerLevel;
-        data.funLevel = this.funLevel;
-        data.socialLevel = this.socialLevel;
-        data.hydieneLevel = this.hydieneLevel;
-
     }
 }

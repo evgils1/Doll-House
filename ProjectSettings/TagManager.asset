@@ -5,8 +5,7 @@ TagManager:
   serializedVersion: 3
   tags:
   - Char0
-  - Child
-  - Adult
+  - Doll
   layers:
   - Default
   - TransparentFX
