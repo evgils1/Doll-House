@@ -10,7 +10,6 @@ public class UIController : MonoBehaviour
     [SerializeField] Slider socialSlider;
     [SerializeField] Slider entertainmentSlider;
 
-    NeedsHolder needsData;
     CharacterManagerSimplified characterManagerSimplified;
     CharacterSelection characterSelector;
     GameObject selectedCharacter;
@@ -28,23 +27,13 @@ public class UIController : MonoBehaviour
         }
         selectedCharacter = characterSelector.characters[characterSelector.currentCharacter];
         characterManagerSimplified = selectedCharacter.GetComponent<CharacterManagerSimplified>();
-        needsData = selectedCharacter.GetComponent<NeedsHolder>();
-        if (needsData == null)
-        {
-            selectedCharacter = characterSelector.characters[characterSelector.currentCharacter];
-            needsData = selectedCharacter.GetComponent<NeedsHolder>();
-        }
-        if (needsData == null)
-            Debug.LogError("UIController: NeedsData reference not found. Assign it in the Inspector or add NeedsData to the scene.");
 
 
     }
 
     private void Update()
     {
-        if (needsData == null)
-            return; // avoid NullReferenceException
-        if(pageShowing == "Needs")
+        if (pageShowing == "Needs")
         {
             NeedsShowing();
         }
@@ -57,6 +46,12 @@ public class UIController : MonoBehaviour
             RelationshipShowing();
         }
 
+    }
+    
+    public void ChangeCharacter()
+    {
+        selectedCharacter = characterSelector.characters[characterSelector.currentCharacter];
+        characterManagerSimplified = selectedCharacter.GetComponent<CharacterManagerSimplified>();
     }
 
     private void NeedsShowing()

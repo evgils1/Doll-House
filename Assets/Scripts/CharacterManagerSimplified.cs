@@ -27,7 +27,7 @@ public class CharacterManagerSimplified : MonoBehaviour, IDataPersistence //Simp
     private float socialDecayRate = 1.5f;
     private float hygieneDecayRate = 3;
 
-    private void Awake()
+    private void Start()
     {
         max = 100;
         min = 0;
@@ -36,9 +36,12 @@ public class CharacterManagerSimplified : MonoBehaviour, IDataPersistence //Simp
         hygiene = 100f;
         fun = 100f;
         social = 100f;
-        Debug.Log(energy + " " + bladder + hygiene + fun + hunger + social);
-
+        if (energy == 100f && bladder == 100f && hygiene == 100f && fun == 100f && social == 100f)
+        {
+            Debug.Log(energy + " " + bladder + hygiene + fun + hunger + social);
+        }
     }
+
     private void Update()
     {
         
