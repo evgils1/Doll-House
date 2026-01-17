@@ -10,6 +10,9 @@ public class CameraSystem : MonoBehaviour
     [SerializeField] private bool useEdgeScrolling = false;
     [SerializeField] private bool useDragPanning = true;
     [SerializeField] private bool useRotationDrag = false;
+    [SerializeField] private GameObject wallsDown;
+    [SerializeField] private GameObject wallsUp;
+    private bool wallsAreDown = false;
     private bool dragPanning = false;
     private bool rotationDragging = false;
     private bool movingToCharacter = false;
@@ -44,6 +47,7 @@ public class CameraSystem : MonoBehaviour
             Vector3.Lerp(transform.position, gameController.GetComponent<CharacterSelection>().characters[gameController.GetComponent<CharacterSelection>().currentCharacter].transform.position, Time.deltaTime * 5f);
             movingToCharacter = false;
         }
+        SetWalls();
     }
 
     private void CameraMovement()
@@ -183,6 +187,25 @@ public class CameraSystem : MonoBehaviour
         {
             Debug.Log("Camera focusing on character " + characterButton);
             movingToCharacter = true;
+        }
+    }
+
+    private void SetWalls()
+    {
+        if (Input.GetKeyDown(KeyCode.Space))
+        {
+            if (wallsAreDown == false)
+            {
+                wallsDown.SetActive(true);
+                wallsUp.SetActive(false);
+                wallsAreDown = true;
+            }
+            else if (wallsAreDown == true)
+            {
+                wallsDown.SetActive(false);
+                wallsUp.SetActive(true);
+                wallsAreDown = false;
+            }
         }
     }
 }

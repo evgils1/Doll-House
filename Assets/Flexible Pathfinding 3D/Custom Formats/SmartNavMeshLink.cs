@@ -19,7 +19,7 @@ namespace FlexiblePathfindingSystem3D
 
             if (removedCount > 0)
             {
-                Debug.Log($"Removed {removedCount} link(s) associated with {this} from NavLinkManager.");
+                //Debug.Log($"Removed {removedCount} link(s) associated with {this} from NavLinkManager.");
                 EditorUtility.SetDirty(NavLinkManager.Instance);
 
             }

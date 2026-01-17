@@ -11,6 +11,9 @@ public class MouseDown : MonoBehaviour
     [SerializeField] Canvas canvas;
     [HideInInspector] public bool interactionTriggered = false;
     [HideInInspector] public Vector3 objectPosition;
+    public Camera mainCamera;
+    public Ray reycastClick;
+    public Vector3 targetposition;
 
     public void Start()
     {
@@ -20,9 +23,13 @@ public class MouseDown : MonoBehaviour
 
     public void OnMouseDown()
     {
-       Debug.Log(interactionTriggered);
         if (!interactionTriggered)
         {
+            //Get Mouse position for location
+            reycastClick = mainCamera.ScreenPointToRay(Input.mousePosition);
+            
+
+            //
             mousePos = Input.mousePosition;
             Debug.Log(canvas.scaleFactor + "Mouse Pos " + mousePos);
             Vector2 startPos = mousePos;

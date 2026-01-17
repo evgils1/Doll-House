@@ -11,10 +11,15 @@ namespace FlexiblePathfindingSystem3D
 
         private NavMeshAgent agent;
         private bool isCrossingLink = false;
+        CharacterSelection characterSelection;
+
+        public GameObject currentCharacter;
 
         void Awake()
         {
-            agent = GetComponent<NavMeshAgent>();
+            characterSelection = GetComponent<CharacterSelection>();
+            currentCharacter = characterSelection.characters[characterSelection.currentCharacter];
+            agent = currentCharacter.GetComponent<NavMeshAgent>();
             if (agent == null)
             {
                 Debug.LogError($"{gameObject.name} character is missing a NavMeshAgent component.");
@@ -23,6 +28,8 @@ namespace FlexiblePathfindingSystem3D
 
         void Update()
         {
+            currentCharacter = characterSelection.characters[characterSelection.currentCharacter];
+            agent = currentCharacter.GetComponent<NavMeshAgent>();
             if (isCrossingLink && !agent.isOnOffMeshLink)
             {
                 isCrossingLink = false;

@@ -10,6 +10,9 @@ public class UIController : MonoBehaviour
     [SerializeField] Slider socialSlider;
     [SerializeField] Slider entertainmentSlider;
 
+    [SerializeField] private GameObject needsPage;
+    [SerializeField] private GameObject skillsPage;
+
     CharacterManagerSimplified characterManagerSimplified;
     CharacterSelection characterSelector;
     GameObject selectedCharacter;
@@ -19,6 +22,16 @@ public class UIController : MonoBehaviour
     private void Start()
     {
         pageShowing = "Needs";
+        if(pageShowing == "Needs")
+        {
+            needsPage.SetActive(true);
+            skillsPage.SetActive(false);
+        }
+        else if(pageShowing == "Skills")
+        {
+            needsPage.SetActive(false);
+            skillsPage.SetActive(true);
+        }
         characterSelector = GetComponent<CharacterSelection>() ?? FindObjectOfType<CharacterSelection>();
         if (characterSelector == null)
         {
@@ -40,10 +53,6 @@ public class UIController : MonoBehaviour
         else if(pageShowing == "Skills")
         {
             SkillsShowing();
-        }
-        else if(pageShowing == "Relationship")
-        {
-            RelationshipShowing();
         }
 
     }
@@ -159,7 +168,18 @@ public class UIController : MonoBehaviour
     {
 
     }
-    private void RelationshipShowing()
+
+
+    public void ShowNeedsPage()
     {
+            pageShowing = "Needs";
+            needsPage.SetActive(true);
+            skillsPage.SetActive(false);
+    }
+    public void ShowSkillsPage()
+    {
+            pageShowing = "Skills";
+            needsPage.SetActive(false);
+            skillsPage.SetActive(true);
     }
 }

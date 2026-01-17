@@ -1,7 +1,8 @@
+using FlexiblePathfindingSystem3D;
+using JetBrains.Annotations;
+using Unity.Mathematics;
 using UnityEngine;
 using UnityEngine.AI;
-using Unity.Mathematics;
-using JetBrains.Annotations;
 
 public class GroundInteractions : MonoBehaviour
 { 
@@ -19,6 +20,8 @@ public class GroundInteractions : MonoBehaviour
     // movement state
     private bool isMoving;
     private Vector3 targetPosition;
+
+
 
     private void Start()
     {
@@ -99,24 +102,26 @@ public class GroundInteractions : MonoBehaviour
             Debug.LogError("GroundInteractions: no main camera found.");
             return;
         }
-
-        Ray ray = cam.ScreenPointToRay(mouseDown.mousePos);
-        float planeY = selectedCharacter.transform.position.y;
-        Plane groundPlane = new Plane(Vector3.up, new Vector3(0f, planeY, 0f));
-        if (groundPlane.Raycast(ray, out float enter))
-        {
-            Vector3 hitPoint = ray.GetPoint(enter);
-            direction = (hitPoint - selectedCharacter.transform.position).normalized;
-           // lookRotation = Quaternion.LookRotation(direction);
-            targetPosition = new Vector3(hitPoint.x, selectedCharacter.transform.position.y, hitPoint.z);
-            animator.SetBool("Running", true);
-        }
-        else
-        {
-            // Fallback: keep current position or use a default
-            targetPosition = selectedCharacter.transform.position;
-            Debug.LogWarning("GroundInteractions: raycast didn't hit plane. Using current position as target.");
-        }
+        /*
+                Ray ray = cam.ScreenPointToRay(mouseDown.mousePos);
+                float planeY = selectedCharacter.transform.position.y;
+                Plane groundPlane = new Plane(Vector3.up, new Vector3(0f, planeY, 0f));
+                if (groundPlane.Raycast(ray, out float enter))
+                {
+                    Vector3 hitPoint = ray.GetPoint(enter);
+                    direction = (hitPoint - selectedCharacter.transform.position).normalized;
+                   // lookRotation = Quaternion.LookRotation(direction);
+                    targetPosition = new Vector3(hitPoint.x, selectedCharacter.transform.position.y, hitPoint.z);
+                    animator.SetBool("Running", true);
+                }
+                else
+                {
+                    // Fallback: keep current position or use a default
+                    targetPosition = selectedCharacter.transform.position;
+                    Debug.LogWarning("GroundInteractions: raycast didn't hit plane. Using current position as target.");
+                }
+        */
+        
 
         isMoving = true;
     }

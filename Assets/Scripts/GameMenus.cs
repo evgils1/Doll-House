@@ -24,6 +24,8 @@ public class GameMenus : MonoBehaviour
     private GameObject buttonBackground2;
     [SerializeField]
     private GameObject buttonBackground3;
+    [SerializeField]
+    private GameObject hintMenu;
 
     public static bool isGamePaused;
 
@@ -42,6 +44,7 @@ public class GameMenus : MonoBehaviour
         background.SetActive(false);
         buttonBorder.SetActive(false);
         xButton.SetActive(false);
+        hintMenu.SetActive(false);
 
 
     }
@@ -94,11 +97,12 @@ public class GameMenus : MonoBehaviour
         background.SetActive(false);
         buttonBorder.SetActive(false);
         xButton.SetActive(false);
+        hintMenu.SetActive(false);
+
     }
 
     public void MainMenu()
     {
-        //should add a Save and quit pop up?
         SceneManager.LoadScene("Menu");
     }
 
@@ -106,5 +110,11 @@ public class GameMenus : MonoBehaviour
     {
         return isGamePaused;
     }
-        
+    
+    public void HelpPage()
+    {
+        isGamePaused = true;
+        background.SetActive(true);
+        hintMenu.SetActive(true);
+    }
 }
