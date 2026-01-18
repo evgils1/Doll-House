@@ -5,27 +5,17 @@ using UnityEngine.SceneManagement;
 
 public class GameMenus : MonoBehaviour
 {
-    [Header("Pause Menu")]
-    [SerializeField]
-    private GameObject resumeButton;
-    [SerializeField]
-    private GameObject settingsButton;
-    [SerializeField]
-    private GameObject menuButton;
-    [SerializeField] 
-    private GameObject xButton;
-    [SerializeField] 
-    private GameObject buttonBorder;
     [SerializeField]
     private GameObject background;
+    [Header("Pause Menu")]
     [SerializeField]
-    private GameObject buttonBackground1;
-    [SerializeField]
-    private GameObject buttonBackground2;
-    [SerializeField]
-    private GameObject buttonBackground3;
+    private GameObject pauseMenu;
+    [Header("Hint Menu")]
     [SerializeField]
     private GameObject hintMenu;
+    [Header("Settings Menu")]
+    [SerializeField] 
+     private GameObject settingsMenu;
 
     public static bool isGamePaused;
 
@@ -34,17 +24,10 @@ public class GameMenus : MonoBehaviour
     {
         //pause menu elements
         isGamePaused = false;
-        resumeButton.SetActive(false);
-        settingsButton.SetActive(false);
-        menuButton.SetActive(false);
-        background.SetActive(false);
-        buttonBackground1.SetActive(false);
-        buttonBackground2.SetActive(false);
-        buttonBackground3.SetActive(false);
-        background.SetActive(false);
-        buttonBorder.SetActive(false);
-        xButton.SetActive(false);
+        pauseMenu.SetActive(false);
         hintMenu.SetActive(false);
+        settingsMenu.SetActive(false);
+        background.SetActive(false);
 
 
     }
@@ -52,7 +35,8 @@ public class GameMenus : MonoBehaviour
     {
         if (Input.GetKeyDown(KeyCode.Escape))
         {
-            if(!isGamePaused)
+            Debug.Log("Escape Key Pressed");
+            if (!isGamePaused)
             {
                 TriggerPause();
             }
@@ -69,16 +53,8 @@ public class GameMenus : MonoBehaviour
     {
         isGamePaused = true;
         Debug.Log("Pause Menu");
-        resumeButton.SetActive(true);
-        settingsButton.SetActive(true);
-        menuButton.SetActive(true);
+        pauseMenu.SetActive(true);
         background.SetActive(true);
-        buttonBackground1.SetActive(true);
-        buttonBackground2.SetActive(true);
-        buttonBackground3.SetActive(true);
-        background.SetActive(true);
-        buttonBorder.SetActive(true);
-        xButton.SetActive(true);
 
 
 
@@ -87,17 +63,10 @@ public class GameMenus : MonoBehaviour
     public void ResumeGame()
     {
         isGamePaused = false;
-        resumeButton.SetActive(false);
-        settingsButton.SetActive(false);
-        menuButton.SetActive(false);
         background.SetActive(false);
-        buttonBackground1.SetActive(false);
-        buttonBackground2.SetActive(false);
-        buttonBackground3.SetActive(false);
-        background.SetActive(false);
-        buttonBorder.SetActive(false);
-        xButton.SetActive(false);
+        pauseMenu.SetActive(false);
         hintMenu.SetActive(false);
+        settingsMenu.SetActive(false);
 
     }
 
@@ -116,5 +85,12 @@ public class GameMenus : MonoBehaviour
         isGamePaused = true;
         background.SetActive(true);
         hintMenu.SetActive(true);
+    }
+    
+    public void SettingsPage()
+    {
+        pauseMenu.SetActive(false);
+        background.SetActive(true);
+        settingsMenu.SetActive(true);
     }
 }

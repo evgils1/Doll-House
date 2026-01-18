@@ -3,6 +3,7 @@ using Cinemachine;
 using Unity.VisualScripting;
 using UnityEngine;
 using UnityEngine.EventSystems;
+using UnityEngine.UI;
 
 public class CameraSystem : MonoBehaviour
 {
@@ -12,6 +13,14 @@ public class CameraSystem : MonoBehaviour
     [SerializeField] private bool useRotationDrag = false;
     [SerializeField] private GameObject wallsDown;
     [SerializeField] private GameObject wallsUp;
+
+    [Header("Settings Buttons")]
+    [SerializeField] private Button dragPanOn;
+    [SerializeField] private Button dragPanOff;
+    [SerializeField] private Button edgeScrollOn;
+    [SerializeField] private Button edgeScrollOff;
+
+
     private bool wallsAreDown = false;
     private bool dragPanning = false;
     private bool rotationDragging = false;
@@ -48,6 +57,7 @@ public class CameraSystem : MonoBehaviour
             movingToCharacter = false;
         }
         SetWalls();
+        CheckSettings();
     }
 
     private void CameraMovement()
@@ -173,11 +183,6 @@ public class CameraSystem : MonoBehaviour
 
     }
 
-    public void ToggleEdgeScrolling()
-    {
-        useEdgeScrolling = !useEdgeScrolling;
-    }
-
     public void FocusOnDoll()
     {
         CharacterSelection characterSelection = gameController.GetComponent<CharacterSelection>();
@@ -207,5 +212,53 @@ public class CameraSystem : MonoBehaviour
                 wallsAreDown = false;
             }
         }
+    }
+
+    public void ToggleDragPanning()
+    {
+        if(useDragPanning)
+        {
+            useDragPanning = false;
+        }
+        else
+        {
+            useDragPanning = true;
+        }
+    }
+    public void ToggleEdgeScroll()
+    {
+        if(useEdgeScrolling)
+        {
+            useEdgeScrolling = false;
+        }
+        else
+        {
+            useEdgeScrolling = true;
+        }
+    }
+
+    private void CheckSettings()
+    {
+        if (useDragPanning)
+        {
+            dragPanOn.interactable = false;
+            dragPanOff.interactable = true;
+        }
+        else
+        {
+            dragPanOn.interactable = true;
+            dragPanOff.interactable = false;
+        }
+        if (useEdgeScrolling)
+        {
+            edgeScrollOff.interactable = true;
+            edgeScrollOn.interactable = false;
+        }
+        else
+        {
+            edgeScrollOn.interactable = true;
+            edgeScrollOff.interactable = false;
+        }
+
     }
 }
