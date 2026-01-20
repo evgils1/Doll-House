@@ -11,10 +11,6 @@ public class DollTagger : MonoBehaviour
 
     public void Start()
     {
-        if (dollParent != null)
-        {
-            Debug.LogWarning("Doll Parent is not assigned!");
-        }
 
         //populate dolls list with all children of dollParent
         for(int i = 0; i < dollParent.transform.childCount; i++)

@@ -13,6 +13,7 @@ public class CameraSystem : MonoBehaviour
     [SerializeField] private bool useRotationDrag = false;
     [SerializeField] private GameObject wallsDown;
     [SerializeField] private GameObject wallsUp;
+    [SerializeField] private GameObject Roof;
 
     [Header("Settings Buttons")]
     [SerializeField] private Button dragPanOn;
@@ -35,6 +36,8 @@ public class CameraSystem : MonoBehaviour
 
     private void Awake()
     {
+        Roof.SetActive(true);
+        wallsUp.SetActive(true);
         followOffset = cinemachineVirtualCamera.GetCinemachineComponent<CinemachineTransposer>().m_FollowOffset;
     }
     void Update()
@@ -203,12 +206,14 @@ public class CameraSystem : MonoBehaviour
             {
                 wallsDown.SetActive(true);
                 wallsUp.SetActive(false);
+                Roof.SetActive(false);
                 wallsAreDown = true;
             }
             else if (wallsAreDown == true)
             {
                 wallsDown.SetActive(false);
                 wallsUp.SetActive(true);
+                Roof.SetActive(true);
                 wallsAreDown = false;
             }
         }

@@ -3,6 +3,7 @@ using UnityEngine.UI;
 
 public class UIController : MonoBehaviour
 {
+    [Header("Needs Sliders")]
     [SerializeField] Slider energySlider;
     [SerializeField] Slider bladderSlider;
     [SerializeField] Slider hygieneSlider;
@@ -10,8 +11,19 @@ public class UIController : MonoBehaviour
     [SerializeField] Slider socialSlider;
     [SerializeField] Slider entertainmentSlider;
 
+    [Header("Skills Sliders")]
+    [SerializeField] Slider cookingSlider;
+    [SerializeField] Slider cleaningSlider;
+    [SerializeField] Slider socialSkillSlider;
+    [SerializeField] TMPro.TextMeshProUGUI cookingLevelText;
+    [SerializeField] TMPro.TextMeshProUGUI cleaningLevelText;
+    [SerializeField] TMPro.TextMeshProUGUI socialLevelText;
+
+    [Header("Pages")]
     [SerializeField] private GameObject needsPage;
     [SerializeField] private GameObject skillsPage;
+
+
 
     CharacterManagerSimplified characterManagerSimplified;
     CharacterSelection characterSelector;
@@ -166,7 +178,13 @@ public class UIController : MonoBehaviour
 
     private void SkillsShowing()
     {
+        cookingSlider.value = characterManagerSimplified.cooking_exp / characterManagerSimplified.max;
+        cleaningSlider.value = characterManagerSimplified.cleaning_exp / characterManagerSimplified.max;
+        socialSkillSlider.value = characterManagerSimplified.social_exp / characterManagerSimplified.max;
 
+        cookingLevelText.text = characterManagerSimplified.cookingSkill.ToString();
+        cleaningLevelText.text = characterManagerSimplified.cleaningSkill.ToString();
+        socialLevelText.text = characterManagerSimplified.socialSkill.ToString();
     }
 
 
@@ -181,5 +199,7 @@ public class UIController : MonoBehaviour
             pageShowing = "Skills";
             needsPage.SetActive(false);
             skillsPage.SetActive(true);
+            
+            
     }
 }

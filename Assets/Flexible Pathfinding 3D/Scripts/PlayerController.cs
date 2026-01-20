@@ -29,6 +29,7 @@ namespace FlexiblePathfindingSystem3D
         GameObject selectedCharacter;
 
         private bool walkingRequest = false;
+        private bool runningRequest = false;
 
         // new: store target and whether we've already requested the path
         private Vector3 targetDestination;
@@ -42,6 +43,7 @@ namespace FlexiblePathfindingSystem3D
             animator = selectedCharacter.GetComponent<Animator>();
             agent = selectedCharacter.GetComponent<NavMeshAgent>();
             
+
             if (physicalStats == null)
             {
                 physicalStats = GetComponent<PhysicalStatsLogic>();
@@ -61,27 +63,36 @@ namespace FlexiblePathfindingSystem3D
             animator = selectedCharacter.GetComponent<Animator>();
             agent = selectedCharacter.GetComponent<NavMeshAgent>();
 
-          
+
             NavMeshAgent agentRef = physicalStats != null ? physicalStats.GetAgent() : agent;
 
-            // Set walking animation based on actual agent motion
-            bool isAgentMoving = agentRef != null && agentRef.velocity.sqrMagnitude > 0.01f;
-            animator.SetBool("Walking", isAgentMoving);
+            // Set animation based on actual agent motion
+            if (walkingRequest == true)
+            {
+                bool isAgentMoving = agentRef != null && agentRef.velocity.sqrMagnitude > 0.01f;
+                animator.SetBool("Walking", isAgentMoving);
+            }
+            else if (runningRequest == true)
+            {
+                bool isAgentMoving = agentRef != null && agentRef.velocity.sqrMagnitude > 0.01f;
+                animator.SetBool("Running", isAgentMoving);
+            }
 
-            if (walkingRequest)
+            if (walkingRequest || runningRequest)
             {
                 // Raycast once to capture the clicked destination
                 if (!pathRequested)
                 {
+                    
                     Ray raycastClick = mainCamera.ScreenPointToRay(Input.mousePosition);
                     if (Physics.Raycast(raycastClick, out var hitInfo))
                     {
-                        Debug.Log("Player Controller: Requesting path to " + hitInfo.point);
+                        Debug.Log("Player Controller: Requesting path to " + hitInfo.point + " mousepos: " + mouseDown.mousePos);
                         targetDestination = hitInfo.point;
                         NavLinkManager.Instance.RequestPath(physicalStats, targetDestination);
                         pathRequested = true;
 
-                        
+
                         if (agentRef != null)
                         {
                             agentRef.isStopped = false;
@@ -99,16 +110,30 @@ namespace FlexiblePathfindingSystem3D
                             // if the agent has no path or has come to a standstill, consider arrived
                             if (!agentRef.hasPath || agentRef.velocity.sqrMagnitude <= 0.01f)
                             {
-                                Debug.Log("Player Controller: Destination reached.");
-                                walkingRequest = false;
-                                pathRequested = false;
+                                if (walkingRequest == true)
+                                {
+                                    Debug.Log("Player Controller: Destination reached.");
+                                    walkingRequest = false;
+                                    pathRequested = false;
 
-                                // Stop the agent and clear its path to prevent further movement/overshoot
-                                agentRef.isStopped = true;
-                                agentRef.ResetPath();
+                                    // Stop the agent and clear its path to prevent further movement/overshoot
+                                    agentRef.isStopped = true;
+                                    agentRef.ResetPath();
 
-                                
-                                animator.SetBool("Walking", false);
+                                    mouseDown.interactionTriggered = false;
+                                    animator.SetBool("Walking", false);
+                                }
+                                else if (runningRequest == true)
+                                {
+                                    Debug.Log("Player Controller: Destination reached.");
+                                    runningRequest = false;
+                                    pathRequested = false;
+                                    // Stop the agent and clear its path to prevent further movement/overshoot
+                                    agentRef.isStopped = true;
+                                    agentRef.ResetPath();
+                                    animator.SetBool("Running", false);
+                                    mouseDown.interactionTriggered = false;
+                                }
                             }
                         }
                     }
@@ -116,9 +141,20 @@ namespace FlexiblePathfindingSystem3D
             }
         }
 
+
+
         public void GoHere()
         {
             walkingRequest = true;
+            pathRequested = false;
+            Destroy(GameObject.Find("Floor interaction buttons(Clone)"));
+            mouseDown.interactionTriggered = false;
+        }
+
+
+        public void RunHere()
+        {
+            runningRequest = true;
             pathRequested = false;
             Destroy(GameObject.Find("Floor interaction buttons(Clone)"));
             mouseDown.interactionTriggered = false;

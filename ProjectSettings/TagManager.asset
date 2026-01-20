@@ -6,6 +6,15 @@ TagManager:
   tags:
   - Char0
   - Doll
+  - Sofa like
+  - Chair like
+  - Shower
+  - cooker
+  - Fridge
+  - Bed
+  - Computer
+  - Ground
+  - TV
   layers:
   - Default
   - TransparentFX
