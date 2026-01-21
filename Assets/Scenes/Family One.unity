@@ -14234,9 +14234,13 @@ MonoBehaviour:
   m_GameObject: {fileID: 167581335}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 0cf64afb8c76d4a4da8d13558dedc160, type: 3}
+  m_Script: {fileID: 11500000, guid: e4c7df09b20b4ba4297a67fc79dfd7c6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlexiblePathfindingSystem3D.PhysicalStatsLogic
+  maxJumpHeight: 6
+  maxJumpDistance: 12
+  maxDropDistance: 10
+  currentCharacter: {fileID: 0}
 --- !u!114 &167581344
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -14263,9 +14267,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 167581335}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 86faf76994c09414fbbeffd49f87ea17, type: 3}
+  m_Script: {fileID: 11500000, guid: 40b22e33b06755b4ba517988547b0617, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::FlexiblePathfindingSystem3D.PlayerController
+  controlMouseButton: 0
+  physicalStats: {fileID: 167581343}
+  mainCamera: {fileID: 1432684508}
+  mouseDown: {fileID: 1446902525}
+  gameController: {fileID: 167581335}
 --- !u!114 &167581346
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -26374,18 +26383,6 @@ NavMeshAgent:
   m_BaseOffset: 0
   m_WalkableMask: 4294967295
   m_ObstacleAvoidanceType: 4
---- !u!114 &294469528
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 294469517}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 86faf76994c09414fbbeffd49f87ea17, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: Assembly-CSharp::FlexiblePathfindingSystem3D.PlayerController
 --- !u!54 &294469530
 Rigidbody:
   m_ObjectHideFlags: 0
@@ -26437,6 +26434,23 @@ MonoBehaviour:
   targetposition: {x: 0, y: 0, z: 0}
   systemSound: {fileID: 163186719}
   currentObject: {fileID: 0}
+--- !u!114 &294469535
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 294469517}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40b22e33b06755b4ba517988547b0617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlexiblePathfindingSystem3D.PlayerController
+  controlMouseButton: 0
+  physicalStats: {fileID: 167581343}
+  mainCamera: {fileID: 1432684508}
+  mouseDown: {fileID: 1446902525}
+  gameController: {fileID: 167581335}
 --- !u!1 &294811541
 GameObject:
   m_ObjectHideFlags: 0
@@ -58641,6 +58655,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f1e8e1bfafe7fa241ba6b4181f3eba85, type: 3}
       insertIndex: -1
       addedObject: {fileID: 579693356}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: f1e8e1bfafe7fa241ba6b4181f3eba85, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 579693359}
   m_SourcePrefab: {fileID: 100100000, guid: f1e8e1bfafe7fa241ba6b4181f3eba85, type: 3}
 --- !u!4 &579693343 stripped
 Transform:
@@ -58789,6 +58806,23 @@ MonoBehaviour:
   targetposition: {x: 0, y: 0, z: 0}
   systemSound: {fileID: 163186719}
   currentObject: {fileID: 0}
+--- !u!114 &579693359
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 579693344}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40b22e33b06755b4ba517988547b0617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlexiblePathfindingSystem3D.PlayerController
+  controlMouseButton: 0
+  physicalStats: {fileID: 167581343}
+  mainCamera: {fileID: 1432684508}
+  mouseDown: {fileID: 1446902525}
+  gameController: {fileID: 167581335}
 --- !u!1 &581003429
 GameObject:
   m_ObjectHideFlags: 0
@@ -85652,6 +85686,9 @@ PrefabInstance:
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
       insertIndex: -1
       addedObject: {fileID: 862660086}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 862660089}
   m_SourcePrefab: {fileID: 100100000, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
 --- !u!4 &862660074 stripped
 Transform:
@@ -85774,6 +85811,23 @@ MonoBehaviour:
   targetposition: {x: 0, y: 0, z: 0}
   systemSound: {fileID: 163186719}
   currentObject: {fileID: 0}
+--- !u!114 &862660089
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 862660075}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40b22e33b06755b4ba517988547b0617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlexiblePathfindingSystem3D.PlayerController
+  controlMouseButton: 0
+  physicalStats: {fileID: 167581343}
+  mainCamera: {fileID: 1432684508}
+  mouseDown: {fileID: 1446902525}
+  gameController: {fileID: 167581335}
 --- !u!1 &862687364
 GameObject:
   m_ObjectHideFlags: 0
@@ -116049,6 +116103,23 @@ Transform:
   m_CorrespondingSourceObject: {fileID: 2033105197973300275, guid: 6206c14b6fb53694cb6b0bb8a41fcb9c, type: 3}
   m_PrefabInstance: {fileID: 1503899638}
   m_PrefabAsset: {fileID: 0}
+--- !u!114 &1160267529
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 1160267514}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 40b22e33b06755b4ba517988547b0617, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::FlexiblePathfindingSystem3D.PlayerController
+  controlMouseButton: 0
+  physicalStats: {fileID: 167581343}
+  mainCamera: {fileID: 1432684508}
+  mouseDown: {fileID: 1446902525}
+  gameController: {fileID: 167581335}
 --- !u!4 &1161147039 stripped
 Transform:
   m_CorrespondingSourceObject: {fileID: 689835093267850410, guid: 723eb7a061ffc9a4289885f4198363db, type: 3}
@@ -150409,10 +150480,14 @@ PrefabInstance:
       propertyPath: gameController
       value: 
       objectReference: {fileID: 167581335}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 7460266996960150482, guid: 6206c14b6fb53694cb6b0bb8a41fcb9c, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
-    m_AddedComponents: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 1692468126580653705, guid: 6206c14b6fb53694cb6b0bb8a41fcb9c, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1160267529}
   m_SourcePrefab: {fileID: 100100000, guid: 6206c14b6fb53694cb6b0bb8a41fcb9c, type: 3}
 --- !u!1 &1504332062
 GameObject:
@@ -164463,13 +164538,13 @@ PrefabInstance:
       addedObject: {fileID: 294469527}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
       insertIndex: -1
-      addedObject: {fileID: 294469528}
-    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
-      insertIndex: -1
       addedObject: {fileID: 294469530}
     - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
       insertIndex: -1
       addedObject: {fileID: 294469532}
+    - targetCorrespondingSourceObject: {fileID: 919132149155446097, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 294469535}
   m_SourcePrefab: {fileID: 100100000, guid: d9cd8eb4a074cd84ab2686c58bcf21d9, type: 3}
 --- !u!1 &1651968826
 GameObject:
