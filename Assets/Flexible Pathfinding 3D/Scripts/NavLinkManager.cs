@@ -14,6 +14,7 @@ namespace FlexiblePathfindingSystem3D
     [ExecuteInEditMode]
     public class NavLinkManager : MonoBehaviour
     {
+       
         public static NavLinkManager Instance { get; private set; }
 
         [SerializeField]

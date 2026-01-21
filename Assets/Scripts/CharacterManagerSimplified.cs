@@ -49,10 +49,7 @@ public class CharacterManagerSimplified : MonoBehaviour, IDataPersistence //Simp
         cooking_exp = 0f;
         social_exp = 0f;
         cleaning_exp = 0f;
-        if (energy == 100f && bladder == 100f && hygiene == 100f && fun == 100f && social == 100f)
-        {
-            Debug.Log(energy + " " + bladder + hygiene + fun + hunger + social);
-        }
+        
     }
 
     private void Update()
@@ -115,38 +112,39 @@ public class CharacterManagerSimplified : MonoBehaviour, IDataPersistence //Simp
 
     public void IncreaseEnergy(float amount)
     {
-        energy += energyDecayRate * (Time.deltaTime / energyDecayRate);
+        energy += amount;
         statChanging = "Energy";
         Clamp();
     }
 
     public void IncreaseHunger(float amount)
     {
-        hunger += hungerDecayRate * (Time.deltaTime / hungerDecayRate);
+        hunger += amount;
         statChanging = "Hunger";
+        Debug.Log("Hunger increased to: " + hunger);
         Clamp();
     }
     public void IncreaseBladder(float amount)
     {
-        bladder += bladderDecayRate * (Time.deltaTime / bladderDecayRate);
+        bladder += amount;
         statChanging = "Bladder";
         Clamp();
     }
     public void IncreaseHygiene(float amount)
     {
-        hygiene += hygieneDecayRate * (Time.deltaTime / hygieneDecayRate);
+        hygiene += amount;
         statChanging = "Hygiene";
         Clamp();
     }
     public void IncreaseSocial(float amount)
     {
-        social += socialDecayRate * (Time.deltaTime / socialDecayRate);
+        social += amount;
         statChanging = "Social";
         Clamp();
     }
     public void IncreaseFun(float amount)
     {
-        fun += funDecayRate * (Time.deltaTime / funDecayRate);
+        fun += amount;
         statChanging = "Fun";
         Clamp();
     }
@@ -183,42 +181,48 @@ public class CharacterManagerSimplified : MonoBehaviour, IDataPersistence //Simp
     //Skills 
     public void IncreaseCookingSkill(float amount)
     {
-        cooking_exp += amount;
-        if(cooking_exp >= 100)
+        if (cookingSkill != 10)
         {
-            cookingSkill += 1;
-            cooking_exp = 0;
+            cooking_exp += amount;
+            if (cooking_exp >= 100)
+            {
+                cookingSkill += 1;
+                cooking_exp = 0;
+            }
         }
-        
-        if(cookingSkill == 10)
-        {
             Debug.Log("Cooking skill maxed!");
-        }
-
     }
 
     public void IncreaseSocialSkill(float amount)
     {
-        social_exp += amount;
-        if (social_exp >= 100)
-        {
-            socialSkill += 1;
-            //change number labe
-            social_exp = 0;
-        }
-        if (socialSkill == 10)
+        if (socialSkill != 10)
         {
             Debug.Log("Social skill maxed!");
+            social_exp += amount;
+            if (social_exp >= 100)
+            {
+                socialSkill += 1;
+                //change number labe
+                social_exp = 0;
+            }
         }
+        Debug.Log("Social skill maxed!");
+
     }
     public void IncreaseCleaningSkill(float amount)
     {
-        cleaning_exp += amount;
-        if (cleaning_exp >= 100)
+        if (cleaningSkill != 10)
         {
-            cleaningSkill += 1; 
-           
+            cleaning_exp += amount;
+            if (cleaning_exp >= 100)
+            {
+                cleaningSkill += 1;
+
+            }
         }
+        
+            Debug.Log("Cleaning skill maxed!");
+        
     }
 
     //save data methods
@@ -232,6 +236,13 @@ public class CharacterManagerSimplified : MonoBehaviour, IDataPersistence //Simp
         this.social = data.socialLevel;
         this.hygiene = data.hygieneLevel;
 
+        this.cookingSkill = data.cookingSkill;
+        this.cleaningSkill = data.cleaningSkill;
+        this.socialSkill = data.socialSkill;
+        this.cooking_exp = data.cookingExp;
+        this.cleaning_exp = data.cleaningExp;
+        this.social_exp = data.socialExp;
+
     }
     public void SaveData(ref GameData data)
     {
@@ -241,6 +252,13 @@ public class CharacterManagerSimplified : MonoBehaviour, IDataPersistence //Simp
         data.funLevel = this.fun;
         data.socialLevel = this.social;
         data.hygieneLevel = this.hygiene;
+
+        data.cookingSkill = this.cookingSkill;
+        data.cleaningSkill = this.cleaningSkill;
+        data.socialSkill = this.socialSkill;
+        data.cookingExp = this.cooking_exp;
+        data.cleaningExp = this.cleaning_exp;
+        data.socialExp = this.social_exp;
 
     }
 }

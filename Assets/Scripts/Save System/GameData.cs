@@ -12,17 +12,16 @@ public class GameData
     public float socialLevel;
     public float hygieneLevel;
 
-    //log current character
+
 
     //skills
+    public float cookingSkill;
+    public float socialSkill;
+    public float cleaningSkill;
+    public float cookingExp;
+    public float socialExp;
+    public float cleaningExp;
 
-    //relationships
 
-    //quest
-
-    //time of day
-    //num of days passed
-
-    //camera position
 
 }

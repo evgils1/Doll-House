@@ -16,6 +16,10 @@ public class GameMenus : MonoBehaviour
     [Header("Settings Menu")]
     [SerializeField] 
      private GameObject settingsMenu;
+    [Header("Challenge Menu")]
+    [SerializeField]
+    private GameObject challengeMenu;
+    
 
     public static bool isGamePaused;
 
@@ -92,5 +96,15 @@ public class GameMenus : MonoBehaviour
         pauseMenu.SetActive(false);
         background.SetActive(true);
         settingsMenu.SetActive(true);
+    }
+
+    public void AcceptChallenge()
+    {
+        pauseMenu.SetActive(false);
+        background.SetActive(false);    
+        challengeMenu.SetActive(false);
+        isGamePaused = false;
+        settingsMenu.SetActive(false);
+        hintMenu.SetActive(false);
     }
 }

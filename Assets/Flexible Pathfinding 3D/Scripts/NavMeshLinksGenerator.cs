@@ -91,12 +91,18 @@ namespace FlexiblePathfindingSystem3D
                 if (!string.IsNullOrEmpty(linkPrefabPath))
                 {
                     standardLinkPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(linkPrefabPath).transform;
+                    return (allComponentsAssigned);
+
                 }
                 else
                 {
                     Debug.LogWarning($"Prefab with name 'LinkPrefab(Standard)' not found in Assets.");
                     allComponentsAssigned = false;
+                    return (allComponentsAssigned);
+
                 }
+
+
             }
 
             if (dropDownLinkPrefab == null)
@@ -105,11 +111,15 @@ namespace FlexiblePathfindingSystem3D
                 if (!string.IsNullOrEmpty(linkPrefabPath))
                 {
                     dropDownLinkPrefab = AssetDatabase.LoadAssetAtPath<GameObject>(linkPrefabPath).transform;
+                    return (allComponentsAssigned);
+
                 }
                 else
                 {
                     Debug.LogError($"Prefab with name 'LinkPrefab(Wide)' not found in Assets.");
                     allComponentsAssigned = false;
+                    return (allComponentsAssigned);
+
                 }
             }
 
@@ -124,11 +134,16 @@ namespace FlexiblePathfindingSystem3D
                         break;
                     }
                 }
+
                 if (navMeshSurface == null)
                 {
                     Debug.LogError($"No NavMeshSurface detected in the current scene. Make sure a NavMeshSurface component is present and the mesh is baked before generating links");
                     allComponentsAssigned = false;
+                    return (allComponentsAssigned);
+
                 }
+                return (allComponentsAssigned);
+
             }
 
             if (navLinkManager == null)
@@ -138,11 +153,17 @@ namespace FlexiblePathfindingSystem3D
                 {
                     Debug.LogError($"No NavLinkManager component detected on the object: {this.name}. Make sure the manager object holds both NavLinkGenerator and NavLinkManager scripts");
                     allComponentsAssigned = false;
+                    return (allComponentsAssigned);
+
                 }
+                return (allComponentsAssigned);
+
             }
             EditorUtility.SetDirty(this);
             return (allComponentsAssigned);
 #endif
+            return false;
+
         }
 
 #if UNITY_EDITOR
@@ -446,10 +467,10 @@ namespace FlexiblePathfindingSystem3D
 
                         if (LinkExists(edge.connectionPoint[startPointIndex], targetEdge.connectionPoint[endPointIndex])) { continue; }
 
-                        EditorUtility.DisplayProgressBar(
+                        /*EditorUtility.DisplayProgressBar(
                             "Generating Links...",
                             $"Checking connection {progress + 1} of {edges.Count - 1}",
-                            progress);
+                            progress);*/
 
                         if (ValidConnectionExists(edge, targetEdge, out startPointIndex, out endPointIndex))
                         {
@@ -475,7 +496,7 @@ namespace FlexiblePathfindingSystem3D
             }
             finally
             {
-                EditorUtility.ClearProgressBar();
+               // EditorUtility.ClearProgressBar();
             }
         }
 
